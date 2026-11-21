@@ -8,67 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:pool-aide-pool-service-fresno-ca@lead-finder
-DTSTAMP:20260921T195213Z
-DTSTART:20261114T090000
-DTEND:20261114T093000
-SUMMARY:Call lead: Pool-Aide Pool Service (Fresno CA)
-LOCATION:4279 N Seventh St\, Fresno\, CA 93726
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (559) 477-7768\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 69.0  |  No-website
-  confidence: 92.0%  |  Buyer signal: 46\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: pool service  |  City: Fresno CA\nAddress:
-  4279 N Seventh St\, Fresno\, CA 93726\nSocials: facebook: https://www.fac
- ebook.com/people/Pool-Aide-Pool-Service/100069762985390/\nDashboard: https
- ://arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1418-governor-nicholls-st-gift-shop-new-orleans-la@lead-finder
-DTSTAMP:20260921T195213Z
-DTSTART:20261114T150000
-DTEND:20261114T153000
-SUMMARY:Call lead: 1418 Governor Nicholls St Gift Shop (New Orleans LA)
-LOCATION:New Orleans African American Museum\, Villa Meilleur - Servant's Q
- uarters\, 1418 Governor Nicholls St Gift Shop\, New Orleans\, LA 70116
-DESCRIPTION:Contact: unknown - ask on call\nPhone: n/a\nEmail: not found\nT
- ier: Starter ($800 build + $150/mo)\nScore: 50.0  |  No-website confidence
- : 80.0%  |  Buyer signal: 20\nAffordability: Lean / early-stage - best pit
- ched Starter\nNiche: gift shop  |  City: New Orleans LA\nAddress: New Orle
- ans African American Museum\, Villa Meilleur - Servant's Quarters\, 1418 G
- overnor Nicholls St Gift Shop\, New Orleans\, LA 70116\nDashboard: https:/
- /arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-a-y-auto-detailing-spa-services-llc-san-antonio-tx@lead-finder
-DTSTAMP:20260922T183110Z
-DTSTART:20261114T180000
-DTEND:20261114T183000
-SUMMARY:Call lead: M.A.Y Auto Detailing Spa Services\, LLC (San Antonio TX)
-LOCATION:22211 I-10 Ste 1206\, San Antonio\, TX 78257
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (210) 953-8035\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 70.5  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 49\nAffordability: Established - go
- od fit for Growth\nNiche: auto detailing  |  City: San Antonio TX\nAddress
- : 22211 I-10 Ste 1206\, San Antonio\, TX 78257\nSocials: instagram: https:
- //www.instagram.com/m.a.yautodetailingspaservices/\nDashboard: https://arj
- unganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:jonathan-s-carpet-renewal-toledo-oh@lead-finder
 DTSTAMP:20260922T183110Z
 DTSTART:20261115T090000
@@ -3527,6 +3466,25 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (918) 853-1479\nEmail: n
   - best pitched Starter\nNiche: photography studio  |  City: Tulsa OK\nAdd
  ress: 1211 E Admiral Blvd\, Tulsa\, OK 74120\nDashboard: https://arjungane
  sh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prime-eats-food-truck-detroit-mi@lead-finder
+DTSTAMP:20261121T204627Z
+DTSTART:20270112T180000
+DTEND:20270112T183000
+SUMMARY:Call lead: Prime Eats Food Truck (Detroit MI)
+LOCATION:9138 Michigan Ave\, Detroit\, MI 48210
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (313) 828-0894\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 62.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 33\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: food truck  |  City: Detroit MI\nAddress: 
+ 9138 Michigan Ave\, Detroit\, MI 48210\nDashboard: https://arjunganesh2011
+ .github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
