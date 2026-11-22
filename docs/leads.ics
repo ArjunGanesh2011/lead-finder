@@ -8,66 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:jonathan-s-carpet-renewal-toledo-oh@lead-finder
-DTSTAMP:20260922T183110Z
-DTSTART:20261115T090000
-DTEND:20261115T093000
-SUMMARY:Call lead: Jonathan's Carpet Renewal (Toledo OH)
-LOCATION:3504 149th St\, Toledo\, OH 43611
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (440) 789-4080\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: carpet cleaning  |  City: Toledo OH\nAddre
- ss: 3504 149th St\, Toledo\, OH 43611\nSocials: facebook: http://facebook.
- com/jonathanscarpetrenewal\nDashboard: https://arjunganesh2011.github.io/l
- ead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:riley-s-carpet-flooring-cleaning-toledo-oh@lead-finder
-DTSTAMP:20260922T183110Z
-DTSTART:20261115T150000
-DTEND:20261115T153000
-SUMMARY:Call lead: Riley's Carpet / Flooring & Cleaning (Toledo OH)
-LOCATION:2104 N Reynolds Rd\, Toledo\, OH 43615
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (419) 535-5542\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 62.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 33\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: carpet cleaning  |  City: Toledo OH\nAddre
- ss: 2104 N Reynolds Rd\, Toledo\, OH 43615\nDashboard: https://arjunganesh
- 2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:heavy-haulers-junk-removal-jacksonville-fl@lead-finder
-DTSTAMP:20260923T185153Z
-DTSTART:20261115T180000
-DTEND:20261115T183000
-SUMMARY:Call lead: Heavy Haulers & Junk Removal (Jacksonville FL)
-LOCATION:1120 Park Ave # D\, Orange Park\, FL 32073
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (904) 576-8383\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 81.5  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 71\nAffordability: Established - go
- od fit for Growth\nNiche: junk removal  |  City: Jacksonville FL\nAddress:
-  1120 Park Ave # D\, Orange Park\, FL 32073\nSocials: facebook: https://ww
- w.facebook.com/people/Heavy-Haulers-Junk-Removal/61576815912556/ | yelp: h
- ttps://www.yelp.com/biz/heavy-haulers-orange-park\nDashboard: https://arju
- nganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:pain-for-sale-grand-rapids-mi@lead-finder
 DTSTAMP:20260923T185153Z
 DTSTART:20261116T090000
@@ -3485,6 +3425,63 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (313) 828-0894\nEmail: n
   - best pitched Starter\nNiche: food truck  |  City: Detroit MI\nAddress: 
  9138 Michigan Ave\, Detroit\, MI 48210\nDashboard: https://arjunganesh2011
  .github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elysian-appliance-repair-atlanta-atlanta-ga@lead-finder
+DTSTAMP:20261122T205551Z
+DTSTART:20270113T090000
+DTEND:20270113T093000
+SUMMARY:Call lead: Elysian Appliance Repair Atlanta (Atlanta GA)
+LOCATION:2049 Lakewood Ave SW\, Atlanta\, GA 30315
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (404) 902-3907\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 61.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 43\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: appliance repair  |  City: Atlanta GA\nAdd
+ ress: 2049 Lakewood Ave SW\, Atlanta\, GA 30315\nDashboard: https://arjung
+ anesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fervent-appliance-repair-atlanta-atlanta-ga@lead-finder
+DTSTAMP:20261122T205551Z
+DTSTART:20270113T150000
+DTEND:20270113T153000
+SUMMARY:Call lead: Fervent Appliance Repair Atlanta (Atlanta GA)
+LOCATION:1995 Rambling Ln\, Atlanta\, GA 30315
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (404) 902-3629\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 61.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 43\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: appliance repair  |  City: Atlanta GA\nAdd
+ ress: 1995 Rambling Ln\, Atlanta\, GA 30315\nDashboard: https://arjunganes
+ h2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:glenridge-appliance-repair-support-atlanta-ga@lead-finder
+DTSTAMP:20261122T205551Z
+DTSTART:20270113T180000
+DTEND:20270113T183000
+SUMMARY:Call lead: Glenridge Appliance Repair Support (Atlanta GA)
+LOCATION:2448 Colorado Trail SW\, Atlanta\, GA 30331
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (470) 468-5164\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 61.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 43\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: appliance repair  |  City: Atlanta GA\nAdd
+ ress: 2448 Colorado Trail SW\, Atlanta\, GA 30331\nDashboard: https://arju
+ nganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
