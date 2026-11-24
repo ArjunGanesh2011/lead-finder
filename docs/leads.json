@@ -1,10 +1,38 @@
 {
-  "generated": "2026-11-24T01:59:47.493297+00:00",
+  "generated": "2026-11-24T23:45:44.150560+00:00",
   "count": 300,
-  "new_today": 3,
-  "queries_used_this_month": 690,
+  "new_today": 1,
+  "queries_used_this_month": 720,
   "query_budget": 950,
   "leads": [
+    {
+      "business_name": "Midland Hardware",
+      "niche": "hardware store",
+      "city": "Kansas City MO",
+      "slug": "midland-hardware-kansas-city-mo",
+      "phone": "(816) 523-0585",
+      "email": null,
+      "contact_name": null,
+      "instagram": null,
+      "address": "7107 Prospect Ave, Kansas City, MO 64132",
+      "maps_url": "https://maps.google.com/?cid=8397330596344251445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "review_count": 96,
+      "description": "More \u00b7 Posts \u00b7 About \u00b7 Photos \u00b7 MIdland Hardware-KC \u00b7 Page \u00b7 Hardware Store \u00b7 4627 Troost Ave, Kansas City, MO, United States, Missouri \u00b7 (816) 531-1411 \u00b7 midlandhardware-kc.com \u00b7 Closed now \u00b7 Not yet rated (1 review)\ufeff \u00b7 See all ...",
+      "socials": {
+        "facebook": "https://www.facebook.com/p/MIdland-Hardware-KC-100070963427975/"
+      },
+      "no_website_confidence": 92.0,
+      "buyer_signal_score": 57,
+      "affordability": "Established - good fit for Growth",
+      "overall_score": 74.5,
+      "suggested_tier": "Growth",
+      "suggested_price": "$1,800 build + $299/mo",
+      "added": "2026-11-24",
+      "logo_image": null,
+      "palette": null,
+      "prompt_file": "prompts/midland-hardware-kansas-city-mo.md"
+    },
     {
       "business_name": "Nick Smith And Sons Construction LLC",
       "niche": "general contractor",
@@ -8061,32 +8089,6 @@
       "logo_image": null,
       "palette": null,
       "prompt_file": "prompts/integrity-painting-llc-lexington-ky.md"
-    },
-    {
-      "business_name": "Aletacos food truck",
-      "niche": "food truck",
-      "city": "San Diego CA",
-      "slug": "aletacos-food-truck-san-diego-ca",
-      "phone": "(619) 735-6291",
-      "email": null,
-      "contact_name": null,
-      "instagram": null,
-      "address": "8455 Commerce Ave, San Diego, CA 92121",
-      "maps_url": "https://maps.google.com/?cid=118431306005660414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "rating": 5,
-      "review_count": 5,
-      "description": "",
-      "socials": {},
-      "no_website_confidence": 80.0,
-      "buyer_signal_score": 34,
-      "affordability": "Lean / early-stage - best pitched Starter",
-      "overall_score": 57.0,
-      "suggested_tier": "Starter",
-      "suggested_price": "$800 build + $150/mo",
-      "added": "2026-08-24",
-      "logo_image": null,
-      "palette": null,
-      "prompt_file": "prompts/aletacos-food-truck-san-diego-ca.md"
     }
   ]
 }

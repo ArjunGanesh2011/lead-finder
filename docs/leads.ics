@@ -8,66 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:pest-control-kc-kansas-city-mo@lead-finder
-DTSTAMP:20260923T185153Z
-DTSTART:20261117T090000
-DTEND:20261117T093000
-SUMMARY:Call lead: Pest Control KC (Kansas City MO)
-LOCATION:300 E 39th St #4552\, Kansas City\, MO 64111
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (816) 678-0893\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 65.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 50\nAffordability: Established - go
- od fit for Growth\nNiche: pest control  |  City: Kansas City MO\nAddress: 
- 300 E 39th St #4552\, Kansas City\, MO 64111\nDashboard: https://arjungane
- sh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:happy-tail-s-mobile-pet-grooming-llc-memphis-tn@lead-finder
-DTSTAMP:20260923T185153Z
-DTSTART:20261117T150000
-DTEND:20261117T153000
-SUMMARY:Call lead: Happy Tail’s Mobile Pet Grooming LLC (Memphis TN)
-LOCATION:Whitworth Cove\, Southaven\, MS 38671
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (901) 833-7644\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 63.0  |  No-website
-  confidence: 80.0%  |  Buyer signal: 46\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: dog grooming  |  City: Memphis TN\nAddress
- : Whitworth Cove\, Southaven\, MS 38671\nDashboard: https://arjunganesh201
- 1.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:atlantic-silver-jewelry-and-permanent-jewelry-virginia-beach-va@lead-finder
-DTSTAMP:20260924T185015Z
-DTSTART:20261117T180000
-DTEND:20261117T183000
-SUMMARY:Call lead: Atlantic Silver Jewelry and Permanent Jewelry (Virginia 
- Beach VA)
-LOCATION:1912B Atlantic Ave\, Virginia Beach\, VA 23451
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (757) 799-0978\nEmail: n
- ot found\nTier: Premium ($3\,500 build + $499/mo)\nScore: 83.0  |  No-webs
- ite confidence: 92.0%  |  Buyer signal: 74\nAffordability: High earner - c
- omfortably fits Premium\nNiche: jewelry store  |  City: Virginia Beach VA\
- nAddress: 1912B Atlantic Ave\, Virginia Beach\, VA 23451\nSocials: faceboo
- k: https://www.facebook.com/fb-answers/atlantic-silver-jewelry-and-permane
- nt-jewelry-virginia-beach/\nDashboard: https://arjunganesh2011.github.io/l
- ead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:cutz-by-cal-minneapolis-mn@lead-finder
 DTSTAMP:20260924T185015Z
 DTSTART:20261118T090000
@@ -3479,6 +3419,26 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (734) 770-2951\nEmail: n
  ess: 6044 N Summit St\, Toledo\, OH 43611\nSocials: yelp: https://www.yelp
  .com/search?find_desc=General+Contractors&find_near=home-pro-of-n-w-o-tole
  do\nDashboard: https://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:midland-hardware-kansas-city-mo@lead-finder
+DTSTAMP:20261124T234544Z
+DTSTART:20270115T090000
+DTEND:20270115T093000
+SUMMARY:Call lead: Midland Hardware (Kansas City MO)
+LOCATION:7107 Prospect Ave\, Kansas City\, MO 64132
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (816) 523-0585\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 74.5  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 57\nAffordability: Established - go
+ od fit for Growth\nNiche: hardware store  |  City: Kansas City MO\nAddress
+ : 7107 Prospect Ave\, Kansas City\, MO 64132\nSocials: facebook: https://w
+ ww.facebook.com/p/MIdland-Hardware-KC-100070963427975/\nDashboard: https:/
+ /arjunganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
