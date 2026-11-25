@@ -1,10 +1,41 @@
 {
-  "generated": "2026-11-24T23:45:44.150560+00:00",
+  "generated": "2026-11-25T23:28:03.013252+00:00",
   "count": 300,
   "new_today": 1,
-  "queries_used_this_month": 720,
+  "queries_used_this_month": 750,
   "query_budget": 950,
   "leads": [
+    {
+      "business_name": "Jojo\u2019s Truck",
+      "niche": "food truck",
+      "city": "Lexington KY",
+      "slug": "jojo-s-truck-lexington-ky",
+      "phone": "(859) 230-2299",
+      "email": "jojo.foodtruck@gmail.com",
+      "contact_name": null,
+      "instagram": "https://www.instagram.com/jojos_truck/",
+      "address": "345 Old Virginia Ave suit#3, Lexington, KY 40504",
+      "maps_url": "https://maps.google.com/?cid=6573614381326137658&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "review_count": 11,
+      "description": "Jojo\u2019s truck \u00b7 Greek Food \u00b7 Page \u00b7 Food Truck \u00b7 641 red mile rd, Lexington, KY, United States, Kentucky \u00b7 (859) 230-2299 \u00b7 +1 859-230-2299 \u00b7 Jojo.foodtruck@gmail.com \u00b7 jojos_truck \u00b7 Not yet rated (0 Reviews)\ufeff \u00b7 See all photos \u00b7 ...",
+      "socials": {
+        "facebook": "https://www.facebook.com/people/Jojos-truck/61575630971140/",
+        "yelp": "https://www.yelp.com/biz/jojos-truck-lexington",
+        "tiktok": "https://www.tiktok.com/place/Jojo-Food-Truck-22535796718723426",
+        "instagram": "https://www.instagram.com/jojos_truck/"
+      },
+      "no_website_confidence": 92.0,
+      "buyer_signal_score": 35,
+      "affordability": "Lean / early-stage - best pitched Starter",
+      "overall_score": 63.5,
+      "suggested_tier": "Starter",
+      "suggested_price": "$800 build + $150/mo",
+      "added": "2026-11-25",
+      "logo_image": null,
+      "palette": null,
+      "prompt_file": "prompts/jojo-s-truck-lexington-ky.md"
+    },
     {
       "business_name": "Midland Hardware",
       "niche": "hardware store",
@@ -8061,34 +8092,6 @@
       "logo_image": null,
       "palette": null,
       "prompt_file": "prompts/david-c-hinton-cpa-pa-winston-salem-nc.md"
-    },
-    {
-      "business_name": "Integrity Painting LLC",
-      "niche": "painting company",
-      "city": "Lexington KY",
-      "slug": "integrity-painting-llc-lexington-ky",
-      "phone": "(859) 953-8571",
-      "email": null,
-      "contact_name": null,
-      "instagram": null,
-      "address": "508 W Maple St, Nicholasville, KY 40356",
-      "maps_url": "https://maps.google.com/?cid=6070908610364766455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "rating": 5,
-      "review_count": 45,
-      "description": "",
-      "socials": {
-        "facebook": "https://www.facebook.com/profile.php?id=100091585840924"
-      },
-      "no_website_confidence": 80.0,
-      "buyer_signal_score": 55,
-      "affordability": "Established - good fit for Growth",
-      "overall_score": 67.5,
-      "suggested_tier": "Growth",
-      "suggested_price": "$1,800 build + $299/mo",
-      "added": "2026-08-24",
-      "logo_image": null,
-      "palette": null,
-      "prompt_file": "prompts/integrity-painting-llc-lexington-ky.md"
     }
   ]
 }

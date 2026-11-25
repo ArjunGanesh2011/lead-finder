@@ -8,65 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:cutz-by-cal-minneapolis-mn@lead-finder
-DTSTAMP:20260924T185015Z
-DTSTART:20261118T090000
-DTEND:20261118T093000
-SUMMARY:Call lead: Cutz By Cal ✂️ (Minneapolis MN)
-LOCATION:2626 NE 2nd St\, Minneapolis\, MN 55418
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (612) 607-3638\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 80.0  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 68\nAffordability: Established - go
- od fit for Growth\nNiche: barbershop  |  City: Minneapolis MN\nAddress: 26
- 26 NE 2nd St\, Minneapolis\, MN 55418\nDashboard: https://arjunganesh2011.
- github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-door-hardware-tampa-fl@lead-finder
-DTSTAMP:20260924T185015Z
-DTSTART:20261118T150000
-DTEND:20261118T153000
-SUMMARY:Call lead: Tampa Door & Hardware (Tampa FL)
-LOCATION:4001 N Nebraska Ave\, Tampa\, FL 33603
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (813) 234-1935\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 70.5  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 49\nAffordability: Established - go
- od fit for Growth\nNiche: hardware store  |  City: Tampa FL\nAddress: 4001
-  N Nebraska Ave\, Tampa\, FL 33603\nSocials: yelp: https://www.yelp.com/bi
- z/tampa-door-and-hardware-tampa | facebook: https://www.facebook.com/p/Tam
- pa-Door-Hardware-100026565412136/\nDashboard: https://arjunganesh2011.gith
- ub.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:central-electrical-pros-birmingham-al@lead-finder
-DTSTAMP:20260924T185015Z
-DTSTART:20261118T180000
-DTEND:20261118T183000
-SUMMARY:Call lead: Central Electrical Pros (Birmingham AL)
-LOCATION:2826 Central Ave\, Homewood\, AL 35209
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (659) 212-6027\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 67.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 54\nAffordability: Established - go
- od fit for Growth\nNiche: electrician  |  City: Birmingham AL\nAddress: 28
- 26 Central Ave\, Homewood\, AL 35209\nDashboard: https://arjunganesh2011.g
- ithub.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:face-body-massage-by-roza-orlando-fl@lead-finder
 DTSTAMP:20260925T190755Z
 DTSTART:20261119T090000
@@ -3439,6 +3380,29 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (816) 523-0585\nEmail: n
  : 7107 Prospect Ave\, Kansas City\, MO 64132\nSocials: facebook: https://w
  ww.facebook.com/p/MIdland-Hardware-KC-100070963427975/\nDashboard: https:/
  /arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jojo-s-truck-lexington-ky@lead-finder
+DTSTAMP:20261125T232803Z
+DTSTART:20270115T150000
+DTEND:20270115T153000
+SUMMARY:Call lead: Jojo’s Truck (Lexington KY)
+LOCATION:345 Old Virginia Ave suit#3\, Lexington\, KY 40504
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (859) 230-2299\nEmail: j
+ ojo.foodtruck@gmail.com\nTier: Starter ($800 build + $150/mo)\nScore: 63.5
+   |  No-website confidence: 92.0%  |  Buyer signal: 35\nAffordability: Lea
+ n / early-stage - best pitched Starter\nNiche: food truck  |  City: Lexing
+ ton KY\nAddress: 345 Old Virginia Ave suit#3\, Lexington\, KY 40504\nSocia
+ ls: facebook: https://www.facebook.com/people/Jojos-truck/61575630971140/ 
+ | yelp: https://www.yelp.com/biz/jojos-truck-lexington | tiktok: https://w
+ ww.tiktok.com/place/Jojo-Food-Truck-22535796718723426 | instagram: https:/
+ /www.instagram.com/jojos_truck/\nDashboard: https://arjunganesh2011.github
+ .io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
