@@ -8,64 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:louisibama-cajun-cuisine-mobile-al@lead-finder
-DTSTAMP:20260925T190755Z
-DTSTART:20261120T090000
-DTEND:20261120T093000
-SUMMARY:Call lead: LouisiBama Cajun Cuisine (Mobile AL)
-LOCATION:FOLLOW OPEN TRUCK APP FOR DAILY LOCATION\, Mobile\, AL 36609
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (251) 454-4591\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 56.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 33\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: food truck  |  City: Mobile AL\nAddress: F
- OLLOW OPEN TRUCK APP FOR DAILY LOCATION\, Mobile\, AL 36609\nDashboard: ht
- tps://arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:my-scandinavia-reno-nv@lead-finder
-DTSTAMP:20260925T190755Z
-DTSTART:20261120T150000
-DTEND:20261120T153000
-SUMMARY:Call lead: My Scandinavia (Reno NV)
-LOCATION:4001 S Virginia St\, Reno\, NV 89502
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (775) 742-9173\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 56.0  |  No-website
-  confidence: 92.0%  |  Buyer signal: 20\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: gift shop  |  City: Reno NV\nAddress: 4001
-  S Virginia St\, Reno\, NV 89502\nSocials: facebook: https://www.facebook.
- com/myscandinavialiving | yelp: https://www.yelp.com/biz/my-scandinavia-re
- no-2\nDashboard: https://arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-electrical-contracting-phoenix-az@lead-finder
-DTSTAMP:20260926T182106Z
-DTSTART:20261120T180000
-DTEND:20261120T183000
-SUMMARY:Call lead: Phoenix Electrical Contracting (Phoenix AZ)
-LOCATION:4717 N 39th Dr\, Phoenix\, AZ 85019
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (866) 650-9644\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 72.5  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 53\nAffordability: Established - go
- od fit for Growth\nNiche: electrician  |  City: Phoenix AZ\nAddress: 4717 
- N 39th Dr\, Phoenix\, AZ 85019\nDashboard: https://arjunganesh2011.github.
- io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:405-house-of-fades-oklahoma-city-ok@lead-finder
 DTSTAMP:20260926T182106Z
 DTSTART:20261121T090000
@@ -3383,6 +3325,26 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (707) 670-2160\nEmail: n
  te confidence: 80.0%  |  Buyer signal: 54\nAffordability: Established - go
  od fit for Growth\nNiche: nail salon  |  City: Sacramento CA\nAddress: 839
  1 Folsom Blvd #3\, Sacramento\, CA 95826\nDashboard: https://arjunganesh20
+ 11.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:royal-furniture-and-rugs-outlet-savannah-ga@lead-finder
+DTSTAMP:20261127T231415Z
+DTSTART:20270116T150000
+DTEND:20270116T153000
+SUMMARY:Call lead: Royal Furniture and Rugs Outlet (Savannah GA)
+LOCATION:5125 Augusta Rd\, Savannah\, GA 31408
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (912) 704-5671\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 62.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 33\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: furniture store  |  City: Savannah GA\nAdd
+ ress: 5125 Augusta Rd\, Savannah\, GA 31408\nSocials: instagram: https://w
+ ww.instagram.com/royalfurnitureoutlet51/\nDashboard: https://arjunganesh20
  11.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY

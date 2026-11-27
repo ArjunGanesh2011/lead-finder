@@ -1,10 +1,38 @@
 {
-  "generated": "2026-11-26T23:29:12.396107+00:00",
+  "generated": "2026-11-27T23:14:15.074267+00:00",
   "count": 300,
-  "new_today": 2,
-  "queries_used_this_month": 780,
+  "new_today": 1,
+  "queries_used_this_month": 810,
   "query_budget": 950,
   "leads": [
+    {
+      "business_name": "Royal Furniture and Rugs Outlet",
+      "niche": "furniture store",
+      "city": "Savannah GA",
+      "slug": "royal-furniture-and-rugs-outlet-savannah-ga",
+      "phone": "(912) 704-5671",
+      "email": null,
+      "contact_name": null,
+      "instagram": "https://www.instagram.com/royalfurnitureoutlet51/",
+      "address": "5125 Augusta Rd, Savannah, GA 31408",
+      "maps_url": "https://maps.google.com/?cid=6482729263967703515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.1,
+      "review_count": 13,
+      "description": "81 Followers, 0 Following, 130 Posts - Royal furniture and Rugs Outlet (@royalfurnitureoutlet51) on Instagram: \"We carry a variety mattresses, furniture, accessories, and more at the lowest prices you\u2019ve ever seen. Stop by and save big!\"",
+      "socials": {
+        "instagram": "https://www.instagram.com/royalfurnitureoutlet51/"
+      },
+      "no_website_confidence": 92.0,
+      "buyer_signal_score": 33,
+      "affordability": "Lean / early-stage - best pitched Starter",
+      "overall_score": 62.5,
+      "suggested_tier": "Starter",
+      "suggested_price": "$800 build + $150/mo",
+      "added": "2026-11-27",
+      "logo_image": null,
+      "palette": null,
+      "prompt_file": "prompts/royal-furniture-and-rugs-outlet-savannah-ga.md"
+    },
     {
       "business_name": "Bigfoot Carpet Cleaning",
       "niche": "carpet cleaning",
@@ -8069,32 +8097,6 @@
       "logo_image": null,
       "palette": null,
       "prompt_file": "prompts/the-man-cometh-greensboro-nc.md"
-    },
-    {
-      "business_name": "Elevated styles Ink",
-      "niche": "tattoo shop",
-      "city": "Sacramento CA",
-      "slug": "elevated-styles-ink-sacramento-ca",
-      "phone": "(916) 203-1546",
-      "email": null,
-      "contact_name": null,
-      "instagram": null,
-      "address": "1810 Del Paso Blvd Ste b, Sacramento, CA 95815",
-      "maps_url": "https://maps.google.com/?cid=16065032921363546457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "rating": null,
-      "review_count": null,
-      "description": "",
-      "socials": {},
-      "no_website_confidence": 80.0,
-      "buyer_signal_score": 22,
-      "affordability": "Lean / early-stage - best pitched Starter",
-      "overall_score": 51.0,
-      "suggested_tier": "Starter",
-      "suggested_price": "$800 build + $150/mo",
-      "added": "2026-08-25",
-      "logo_image": null,
-      "palette": null,
-      "prompt_file": "prompts/elevated-styles-ink-sacramento-ca.md"
     }
   ]
 }
