@@ -8,65 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:405-house-of-fades-oklahoma-city-ok@lead-finder
-DTSTAMP:20260926T182106Z
-DTSTART:20261121T090000
-DTEND:20261121T093000
-SUMMARY:Call lead: 405 House of Fades (Oklahoma City OK)
-LOCATION:2000 N MacArthur Blvd\, Oklahoma City\, OK 73127
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (405) 673-7142\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 70.0  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 48\nAffordability: Established - go
- od fit for Growth\nNiche: barbershop  |  City: Oklahoma City OK\nAddress: 
- 2000 N MacArthur Blvd\, Oklahoma City\, OK 73127\nSocials: yelp: https://w
- ww.yelp.com/biz/405-house-of-fades-oklahoma-city | facebook: https://www.f
- acebook.com/p/405-House-of-Fades-61583335062850/\nDashboard: https://arjun
- ganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:shaner-bros-bookkeeping-llc-des-moines-ia@lead-finder
-DTSTAMP:20260926T182106Z
-DTSTART:20261121T150000
-DTEND:20261121T153000
-SUMMARY:Call lead: Shaner Bros Bookkeeping LLC (Des Moines IA)
-LOCATION:6455 Galleria Dr\, West Des Moines\, IA 50266
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (531) 346-6990\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 64.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 48\nAffordability: Established - go
- od fit for Growth\nNiche: bookkeeping service  |  City: Des Moines IA\nAdd
- ress: 6455 Galleria Dr\, West Des Moines\, IA 50266\nDashboard: https://ar
- junganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:the-little-loaf-bakery-fort-wayne-in@lead-finder
-DTSTAMP:20260926T182106Z
-DTSTART:20261121T180000
-DTEND:20261121T183000
-SUMMARY:Call lead: The Little Loaf Bakery (Fort Wayne IN)
-LOCATION:4124 Knightway Dr\, Fort Wayne\, IN 46815
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (260) 348-3287\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 52.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 25\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: bakery  |  City: Fort Wayne IN\nAddress: 4
- 124 Knightway Dr\, Fort Wayne\, IN 46815\nDashboard: https://arjunganesh20
- 11.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mooney-brothers-electricians-pittsburgh-pa@lead-finder
 DTSTAMP:20260927T185417Z
 DTSTART:20261122T090000
