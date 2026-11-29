@@ -8,63 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:mooney-brothers-electricians-pittsburgh-pa@lead-finder
-DTSTAMP:20260927T185417Z
-DTSTART:20261122T090000
-DTEND:20261122T093000
-SUMMARY:Call lead: Mooney Brothers Electricians (Pittsburgh PA)
-LOCATION:430 E 10th Ave #7300\, Munhall\, PA 15120
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (412) 899-2855\nEmail: n
- ot found\nTier: Premium ($3\,500 build + $499/mo)\nScore: 83.5  |  No-webs
- ite confidence: 92.0%  |  Buyer signal: 75\nAffordability: High earner - c
- omfortably fits Premium\nNiche: electrician  |  City: Pittsburgh PA\nAddre
- ss: 430 E 10th Ave #7300\, Munhall\, PA 15120\nDashboard: https://arjungan
- esh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nathan-sons-electricians-pittsburgh-pa@lead-finder
-DTSTAMP:20260927T185417Z
-DTSTART:20261122T150000
-DTEND:20261122T153000
-SUMMARY:Call lead: Nathan & Sons Electricians (Pittsburgh PA)
-LOCATION:100 Graham St #5500\, McKees Rocks\, PA 15136
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (412) 850-2587\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 78.0  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 64\nAffordability: Established - go
- od fit for Growth\nNiche: electrician  |  City: Pittsburgh PA\nAddress: 10
- 0 Graham St #5500\, McKees Rocks\, PA 15136\nDashboard: https://arjunganes
- h2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pioneers-affordable-auto-insurance-agency-spokane-wa@lead-finder
-DTSTAMP:20260927T185417Z
-DTSTART:20261122T180000
-DTEND:20261122T183000
-SUMMARY:Call lead: Pioneers Affordable Auto Insurance Agency (Spokane WA)
-LOCATION:1212 N Washington St #149\, Spokane\, WA 99201
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (480) 916-3349\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 68.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 56\nAffordability: Established - go
- od fit for Growth\nNiche: insurance agency  |  City: Spokane WA\nAddress: 
- 1212 N Washington St #149\, Spokane\, WA 99201\nDashboard: https://arjunga
- nesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:midwest-appliance-repair-solutions-cleveland-oh@lead-finder
 DTSTAMP:20260927T185417Z
 DTSTART:20261123T090000
