@@ -8,64 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:midwest-appliance-repair-solutions-cleveland-oh@lead-finder
-DTSTAMP:20260927T185417Z
-DTSTART:20261123T090000
-DTEND:20261123T093000
-SUMMARY:Call lead: Midwest Appliance Repair Solutions (Cleveland OH)
-LOCATION:3339 W 117th St\, Cleveland\, OH 44111
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (216) 493-9869\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 60.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Cleveland OH\nA
- ddress: 3339 W 117th St\, Cleveland\, OH 44111\nDashboard: https://arjunga
- nesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:cedar-appliance-repair-professionals-cleveland-oh@lead-finder
-DTSTAMP:20260927T185417Z
-DTSTART:20261123T150000
-DTEND:20261123T153000
-SUMMARY:Call lead: Cedar Appliance Repair Professionals (Cleveland OH)
-LOCATION:7510 US-6\, Cleveland\, OH 44103
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (216) 493-9828\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 60.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Cleveland OH\nA
- ddress: 7510 US-6\, Cleveland\, OH 44103\nDashboard: https://arjunganesh20
- 11.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:crosscounty-appliance-repair-professionals-cleveland-oh@lead-finder
-DTSTAMP:20260927T185417Z
-DTSTART:20261123T180000
-DTEND:20261123T183000
-SUMMARY:Call lead: CrossCounty Appliance Repair Professionals (Cleveland OH
- )
-LOCATION:4212 Green Ct\, Cleveland\, OH 44104
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (216) 493-9831\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 60.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Cleveland OH\nA
- ddress: 4212 Green Ct\, Cleveland\, OH 44104\nDashboard: https://arjungane
- sh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:cedarbrook-appliance-repair-solutions-cleveland-oh@lead-finder
 DTSTAMP:20260927T185417Z
 DTSTART:20261124T090000
@@ -3230,6 +3172,25 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (912) 704-5671\nEmail: n
  ress: 5125 Augusta Rd\, Savannah\, GA 31408\nSocials: instagram: https://w
  ww.instagram.com/royalfurnitureoutlet51/\nDashboard: https://arjunganesh20
  11.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:big-league-roofers-louisville-ky@lead-finder
+DTSTAMP:20261201T053235Z
+DTSTART:20270116T180000
+DTEND:20270116T183000
+SUMMARY:Call lead: Big League Roofers (Louisville KY)
+LOCATION:10845 Bluegrass Pkwy\, Louisville\, KY 40299
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (502) 876-7663\nEmail: n
+ ot found\nTier: Premium ($3\,500 build + $499/mo)\nScore: 88.0  |  No-webs
+ ite confidence: 92.0%  |  Buyer signal: 84\nAffordability: High earner - c
+ omfortably fits Premium\nNiche: roofing company  |  City: Louisville KY\nA
+ ddress: 10845 Bluegrass Pkwy\, Louisville\, KY 40299\nDashboard: https://a
+ rjunganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
