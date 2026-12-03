@@ -8,82 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:wet-tacos-nashville-nashville-tn@lead-finder
-DTSTAMP:20260928T210436Z
-DTSTART:20261125T150000
-DTEND:20261125T153000
-SUMMARY:Call lead: Wet Tacos Nashville (Nashville TN)
-LOCATION:606 Monroe St\, Nashville\, TN 37208
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (615) 207-4668\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 65.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 39\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: food truck  |  City: Nashville TN\nAddress
- : 606 Monroe St\, Nashville\, TN 37208\nDashboard: https://arjunganesh2011
- .github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:safe-appliance-repair-service-llc-sacramento-ca@lead-finder
-DTSTAMP:20260929T194733Z
-DTSTART:20261125T180000
-DTEND:20261125T183000
-SUMMARY:Call lead: Safe Appliance Repair Service LLC (Sacramento CA)
-LOCATION:9539 Castleshore Way\, Elk Grove\, CA 95758
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (585) 200-2625\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 77.5  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 63\nAffordability: Established - go
- od fit for Growth\nNiche: appliance repair  |  City: Sacramento CA\nAddres
- s: 9539 Castleshore Way\, Elk Grove\, CA 95758\nDashboard: https://arjunga
- nesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:city-bird-tattoo-pittsburgh-pa@lead-finder
-DTSTAMP:20260929T194733Z
-DTSTART:20261126T090000
-DTEND:20261126T093000
-SUMMARY:Call lead: City Bird Tattoo (Pittsburgh PA)
-LOCATION:2012 Murray Ave\, Pittsburgh\, PA 15217
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (412) 214-2583\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 64.5  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 49\nAffordability: Established - go
- od fit for Growth\nNiche: tattoo shop  |  City: Pittsburgh PA\nAddress: 20
- 12 Murray Ave\, Pittsburgh\, PA 15217\nDashboard: https://arjunganesh2011.
- github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-nail-studio-seattle-wa@lead-finder
-DTSTAMP:20260929T194733Z
-DTSTART:20261126T150000
-DTEND:20261126T153000
-SUMMARY:Call lead: Seattle Nail Studio (Seattle WA)
-LOCATION:4219 University Wy NE\, Seattle\, WA 98105
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (253) 388-1833\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 60.0  |  No-website
-  confidence: 80.0%  |  Buyer signal: 40\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: nail salon  |  City: Seattle WA\nAddress: 
- 4219 University Wy NE\, Seattle\, WA 98105\nDashboard: https://arjunganesh
- 2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:pooch-perfect-boutique-llc-boise-id@lead-finder
 DTSTAMP:20260929T194733Z
 DTSTART:20261126T180000
@@ -3114,6 +3038,45 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (502) 876-7663\nEmail: n
  omfortably fits Premium\nNiche: roofing company  |  City: Louisville KY\nA
  ddress: 10845 Bluegrass Pkwy\, Louisville\, KY 40299\nDashboard: https://a
  rjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jackson-s-junk-removal-seattle-wa@lead-finder
+DTSTAMP:20261203T170154Z
+DTSTART:20270117T090000
+DTEND:20270117T093000
+SUMMARY:Call lead: Jackson's Junk Removal (Seattle WA)
+LOCATION:140 Lakeside Ave\, Seattle\, WA 98122
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (206) 510-2839\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 68.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 45\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: junk removal  |  City: Seattle WA\nAddress
+ : 140 Lakeside Ave\, Seattle\, WA 98122\nSocials: yelp: https://www.yelp.c
+ om/biz/jacksons-junk-removal-seattle-2\nDashboard: https://arjunganesh2011
+ .github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-flow-commercial-pressure-washing-el-paso-tx@lead-finder
+DTSTAMP:20261203T170154Z
+DTSTART:20270117T150000
+DTEND:20270117T153000
+SUMMARY:Call lead: PRO FLOW Commercial Pressure Washing (El Paso TX)
+LOCATION:3633 Yellow Rose St\, El Paso\, TX 79936
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (915) 277-2760\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 60.0  |  No-website
+  confidence: 80.0%  |  Buyer signal: 40\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: pressure washing  |  City: El Paso TX\nAdd
+ ress: 3633 Yellow Rose St\, El Paso\, TX 79936\nDashboard: https://arjunga
+ nesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
