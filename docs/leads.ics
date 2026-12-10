@@ -8,64 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:all-star-roof-repair-replacement-fresno-ca@lead-finder
-DTSTAMP:20261003T183251Z
-DTSTART:20261202T090000
-DTEND:20261202T093000
-SUMMARY:Call lead: All Star Roof Repair & Replacement (Fresno CA)
-LOCATION:1099 E Champlain Dr\, Fresno\, CA 93720
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (350) 203-9256\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 68.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 56\nAffordability: Established - go
- od fit for Growth\nNiche: roofing company  |  City: Fresno CA\nAddress: 10
- 99 E Champlain Dr\, Fresno\, CA 93720\nDashboard: https://arjunganesh2011.
- github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:integrity-first-insurance-agency-cleveland-oh@lead-finder
-DTSTAMP:20261003T183251Z
-DTSTART:20261202T150000
-DTEND:20261202T153000
-SUMMARY:Call lead: Integrity First Insurance Agency (Cleveland OH)
-LOCATION:12 Aetna Rd\, Cleveland\, OH 44105
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (216) 202-8393\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 66.5  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 53\nAffordability: Established - go
- od fit for Growth\nNiche: insurance agency  |  City: Cleveland OH\nAddress
- : 12 Aetna Rd\, Cleveland\, OH 44105\nDashboard: https://arjunganesh2011.g
- ithub.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-landscape-designers-architects-jacksonville-fl@lead-finder
-DTSTAMP:20261003T183251Z
-DTSTART:20261202T180000
-DTEND:20261202T183000
-SUMMARY:Call lead: Jacksonville Landscape Designers & Architects (Jacksonvi
- lle FL)
-LOCATION:50 N Laura St\, Jacksonville\, FL 32202
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (904) 925-4738\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 63.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 47\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: landscaping company  |  City: Jacksonville
-  FL\nAddress: 50 N Laura St\, Jacksonville\, FL 32202\nDashboard: https://
- arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:immediate-emergency-dental-indianapolis-in@lead-finder
 DTSTAMP:20261004T183138Z
 DTSTART:20261203T090000
@@ -2997,6 +2939,26 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (336) 987-3533\nEmail: n
  ddress: 812 Larkwood Dr\, Greensboro\, NC 27410\nSocials: facebook: https:
  //www.facebook.com/p/MrBrents-24hr-Cleaning-Services-100025077830783/\nDas
  hboard: https://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mike-palmer-automotive-salt-lake-city-ut@lead-finder
+DTSTAMP:20261210T052859Z
+DTSTART:20270121T180000
+DTEND:20270121T183000
+SUMMARY:Call lead: Mike Palmer Automotive (Salt Lake City UT)
+LOCATION:39 W 900 S\, Salt Lake City\, UT 84101
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (801) 485-1212\nEmail: n
+ ot found\nTier: Premium ($3\,500 build + $499/mo)\nScore: 82.5  |  No-webs
+ ite confidence: 92.0%  |  Buyer signal: 73\nAffordability: High earner - c
+ omfortably fits Premium\nNiche: auto repair shop  |  City: Salt Lake City 
+ UT\nAddress: 39 W 900 S\, Salt Lake City\, UT 84101\nSocials: yelp: https:
+ //www.yelp.com/biz/mike-palmer-automotive-salt-lake-city-2\nDashboard: htt
+ ps://arjunganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead

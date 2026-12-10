@@ -1,10 +1,38 @@
 {
-  "generated": "2026-12-09T01:10:26.288912+00:00",
+  "generated": "2026-12-10T05:28:59.158895+00:00",
   "count": 300,
-  "new_today": 3,
-  "queries_used_this_month": 240,
+  "new_today": 1,
+  "queries_used_this_month": 270,
   "query_budget": 950,
   "leads": [
+    {
+      "business_name": "Mike Palmer Automotive",
+      "niche": "auto repair shop",
+      "city": "Salt Lake City UT",
+      "slug": "mike-palmer-automotive-salt-lake-city-ut",
+      "phone": "(801) 485-1212",
+      "email": null,
+      "contact_name": null,
+      "instagram": null,
+      "address": "39 W 900 S, Salt Lake City, UT 84101",
+      "maps_url": "https://maps.google.com/?cid=7961843968658212771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "review_count": 393,
+      "description": "Situated in the bustling area of Salt Lake City, UT, Mike Palmer Automotive is your reliable destination for premier auto repair services.",
+      "socials": {
+        "yelp": "https://www.yelp.com/biz/mike-palmer-automotive-salt-lake-city-2"
+      },
+      "no_website_confidence": 92.0,
+      "buyer_signal_score": 73,
+      "affordability": "High earner - comfortably fits Premium",
+      "overall_score": 82.5,
+      "suggested_tier": "Premium",
+      "suggested_price": "$3,500 build + $499/mo",
+      "added": "2026-12-10",
+      "logo_image": null,
+      "palette": null,
+      "prompt_file": "prompts/mike-palmer-automotive-salt-lake-city-ut.md"
+    },
     {
       "business_name": "BC Automotive",
       "niche": "auto repair shop",
@@ -8069,32 +8097,6 @@
       "logo_image": null,
       "palette": null,
       "prompt_file": "prompts/artist-unlimited-tattoo-gallery-llc-milwaukee-wi.md"
-    },
-    {
-      "business_name": "Glass city barbershop",
-      "niche": "barbershop",
-      "city": "Toledo OH",
-      "slug": "glass-city-barbershop-toledo-oh",
-      "phone": "(419) 261-2229",
-      "email": null,
-      "contact_name": null,
-      "instagram": null,
-      "address": "3558 Stickney Ave, Toledo, OH 43608",
-      "maps_url": "https://maps.google.com/?cid=1292364254533197369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "rating": 5,
-      "review_count": 25,
-      "description": "",
-      "socials": {},
-      "no_website_confidence": 80.0,
-      "buyer_signal_score": 43,
-      "affordability": "Lean / early-stage - best pitched Starter",
-      "overall_score": 61.5,
-      "suggested_tier": "Starter",
-      "suggested_price": "$800 build + $150/mo",
-      "added": "2026-08-28",
-      "logo_image": null,
-      "palette": null,
-      "prompt_file": "prompts/glass-city-barbershop-toledo-oh.md"
     }
   ]
 }
