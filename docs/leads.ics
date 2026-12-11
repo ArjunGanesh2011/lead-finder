@@ -8,63 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:immediate-emergency-dental-indianapolis-in@lead-finder
-DTSTAMP:20261004T183138Z
-DTSTART:20261203T090000
-DTEND:20261203T093000
-SUMMARY:Call lead: Immediate Emergency Dental (Indianapolis IN)
-LOCATION:2928 W 10th St\, Indianapolis\, IN 46222
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (866) 332-0915\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 69.5  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 59\nAffordability: Established - go
- od fit for Growth\nNiche: dental office  |  City: Indianapolis IN\nAddress
- : 2928 W 10th St\, Indianapolis\, IN 46222\nDashboard: https://arjunganesh
- 2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hvac-contractor-and-services-spokane-wa@lead-finder
-DTSTAMP:20261004T183138Z
-DTSTART:20261203T150000
-DTEND:20261203T153000
-SUMMARY:Call lead: HVAC Contractor And Services (Spokane WA)
-LOCATION:505 W Riverside Ave\, Spokane\, WA 99201
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (509) 516-0406\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 68.5  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 57\nAffordability: Established - go
- od fit for Growth\nNiche: HVAC company  |  City: Spokane WA\nAddress: 505 
- W Riverside Ave\, Spokane\, WA 99201\nDashboard: https://arjunganesh2011.g
- ithub.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bingham-hvac-repair-spokane-spokane-wa@lead-finder
-DTSTAMP:20261004T183138Z
-DTSTART:20261203T180000
-DTEND:20261203T183000
-SUMMARY:Call lead: Bingham HVAC Repair Spokane (Spokane WA)
-LOCATION:100b N Wall St\, Spokane\, WA 99201
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (509) 357-7771\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 68.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 56\nAffordability: Established - go
- od fit for Growth\nNiche: HVAC company  |  City: Spokane WA\nAddress: 100b
-  N Wall St\, Spokane\, WA 99201\nDashboard: https://arjunganesh2011.github
- .io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:bede-hvac-repair-spokane-spokane-wa@lead-finder
 DTSTAMP:20261004T183138Z
 DTSTART:20261204T090000
@@ -2959,6 +2902,83 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (801) 485-1212\nEmail: n
  UT\nAddress: 39 W 900 S\, Salt Lake City\, UT 84101\nSocials: yelp: https:
  //www.yelp.com/biz/mike-palmer-automotive-salt-lake-city-2\nDashboard: htt
  ps://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bradson-low-cost-auto-insurance-tucson-az@lead-finder
+DTSTAMP:20261211T072731Z
+DTSTART:20270122T090000
+DTEND:20270122T093000
+SUMMARY:Call lead: bradson Low Cost Auto insurance (Tucson AZ)
+LOCATION:310 S Williams Blvd #230\, Tucson\, AZ 85711
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (551) 205-0551\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 68.5  |  No-websi
+ te confidence: 80.0%  |  Buyer signal: 57\nAffordability: Established - go
+ od fit for Growth\nNiche: insurance agency  |  City: Tucson AZ\nAddress: 3
+ 10 S Williams Blvd #230\, Tucson\, AZ 85711\nDashboard: https://arjunganes
+ h2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:back-forty-ace-hardware-tulsa-ok@lead-finder
+DTSTAMP:20261211T072731Z
+DTSTART:20270122T150000
+DTEND:20270122T153000
+SUMMARY:Call lead: Back Forty ACE Hardware (Tulsa OK)
+LOCATION:15309 S Memorial Dr\, Bixby\, OK 74008
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (918) 366-4505\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 67.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 43\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: hardware store  |  City: Tulsa OK\nAddress
+ : 15309 S Memorial Dr\, Bixby\, OK 74008\nDashboard: https://arjunganesh20
+ 11.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:peltate-appliance-repair-chattanooga-chattanooga-tn@lead-finder
+DTSTAMP:20261211T072731Z
+DTSTART:20270122T180000
+DTEND:20270122T183000
+SUMMARY:Call lead: Peltate Appliance Repair Chattanooga (Chattanooga TN)
+LOCATION:207 E Main St\, Chattanooga\, TN 37408
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (423) 427-3869\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 61.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 43\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: appliance repair  |  City: Chattanooga TN\
+ nAddress: 207 E Main St\, Chattanooga\, TN 37408\nDashboard: https://arjun
+ ganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barycentric-appliance-repair-chattanooga-chattanooga-tn@lead-finder
+DTSTAMP:20261211T072731Z
+DTSTART:20270123T090000
+DTEND:20270123T093000
+SUMMARY:Call lead: Barycentric Appliance Repair Chattanooga (Chattanooga TN
+ )
+LOCATION:1301 E 13th St\, Chattanooga\, TN 37404
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (423) 427-3883\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 61.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 43\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: appliance repair  |  City: Chattanooga TN\
+ nAddress: 1301 E 13th St\, Chattanooga\, TN 37404\nDashboard: https://arju
+ nganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
