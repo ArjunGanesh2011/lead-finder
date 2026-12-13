@@ -8,65 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:east-side-carpet-flooring-el-paso-tx@lead-finder
-DTSTAMP:20261005T215008Z
-DTSTART:20261205T090000
-DTEND:20261205T093000
-SUMMARY:Call lead: East Side Carpet & Flooring (El Paso TX)
-LOCATION:11394 James Watt Dr\, El Paso\, TX 79936
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (915) 790-1095\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 69.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 47\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: flooring company  |  City: El Paso TX\nAdd
- ress: 11394 James Watt Dr\, El Paso\, TX 79936\nDashboard: https://arjunga
- nesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:greater-boston-cleaning-worcester-ma@lead-finder
-DTSTAMP:20261005T215008Z
-DTSTART:20261205T150000
-DTEND:20261205T153000
-SUMMARY:Call lead: Greater Boston Cleaning (Worcester MA)
-LOCATION:18 Hilltop Dr\, Millbury\, MA 01527
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (617) 545-4725\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: pressure washing  |  City: Worcester MA\nA
- ddress: 18 Hilltop Dr\, Millbury\, MA 01527\nSocials: yelp: https://www.ye
- lp.com/biz/greater-boston-cleaning-millbury | facebook: https://www.facebo
- ok.com/p/Greater-Boston-Cleaning-61558022190093/\nDashboard: https://arjun
- ganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a-realiable-appliance-chattanooga-tn@lead-finder
-DTSTAMP:20261005T215008Z
-DTSTART:20261205T180000
-DTEND:20261205T183000
-SUMMARY:Call lead: A Realiable Appliance. (Chattanooga TN)
-LOCATION:4811 Bellbrook Dr\, Chattanooga\, TN 37416
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (423) 719-3535\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 56.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 33\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Chattanooga TN\
- nAddress: 4811 Bellbrook Dr\, Chattanooga\, TN 37416\nDashboard: https://a
- rjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:urgent-lawn-care-philadelphia-philadelphia-pa@lead-finder
 DTSTAMP:20261005T215008Z
 DTSTART:20261206T090000
@@ -2958,6 +2899,25 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (757) 967-7123\nEmail: n
   - best pitched Starter\nNiche: photography studio  |  City: Virginia Beac
  h VA\nAddress: 1505 Taylor Farm Rd\, Virginia Beach\, VA 23453\nDashboard:
   https://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barbers-hop-mobile-barber-service-greensboro-nc@lead-finder
+DTSTAMP:20261213T054922Z
+DTSTART:20270124T090000
+DTEND:20270124T093000
+SUMMARY:Call lead: Barbers Hop ~ Mobile Barber Service (Greensboro NC)
+LOCATION:4604 W Market St #108\, Greensboro\, NC 27407
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (336) 382-5390\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 73.0  |  No-websi
+ te confidence: 80.0%  |  Buyer signal: 66\nAffordability: Established - go
+ od fit for Growth\nNiche: barbershop  |  City: Greensboro NC\nAddress: 460
+ 4 W Market St #108\, Greensboro\, NC 27407\nDashboard: https://arjunganesh
+ 2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
