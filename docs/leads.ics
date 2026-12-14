@@ -8,65 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:urgent-lawn-care-philadelphia-philadelphia-pa@lead-finder
-DTSTAMP:20261005T215008Z
-DTSTART:20261206T090000
-DTEND:20261206T093000
-SUMMARY:Call lead: Urgent Lawn Care Philadelphia (Philadelphia PA)
-LOCATION:3417 Janney St\, Philadelphia\, PA 19134
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (844) 613-3070\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 52.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 25\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: lawn care service  |  City: Philadelphia P
- A\nAddress: 3417 Janney St\, Philadelphia\, PA 19134\nDashboard: https://a
- rjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pure-lite-pressure-washing-colorado-springs-co@lead-finder
-DTSTAMP:20261006T195849Z
-DTSTART:20261206T150000
-DTEND:20261206T153000
-SUMMARY:Call lead: PURE LITE PRESSURE WASHING (Colorado Springs CO)
-LOCATION:410 Valley Hi Cir 410 B\, Colorado Springs\, CO 80910
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (719) 651-4310\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: pressure washing  |  City: Colorado Spring
- s CO\nAddress: 410 Valley Hi Cir 410 B\, Colorado Springs\, CO 80910\nSoci
- als: yelp: https://www.yelp.com/search?find_desc=Painters&find_near=pure-l
- ite-pressure-washing-colorado-springs\nDashboard: https://arjunganesh2011.
- github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:all-star-balloons-more-new-orleans-la@lead-finder
-DTSTAMP:20261006T195849Z
-DTSTART:20261206T180000
-DTEND:20261206T183000
-SUMMARY:Call lead: All Star Balloons & More (New Orleans LA)
-LOCATION:1531 N Claiborne Ave\, New Orleans\, LA 70116
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (504) 635-5600\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: florist  |  City: New Orleans LA\nAddress:
-  1531 N Claiborne Ave\, New Orleans\, LA 70116\nDashboard: https://arjunga
- nesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:k-b-paint-and-stain-llc-colorado-springs-co@lead-finder
 DTSTAMP:20261006T195849Z
 DTSTART:20261207T090000
@@ -2918,6 +2859,46 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (336) 382-5390\nEmail: n
  od fit for Growth\nNiche: barbershop  |  City: Greensboro NC\nAddress: 460
  4 W Market St #108\, Greensboro\, NC 27407\nDashboard: https://arjunganesh
  2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shelby-inks-lexington-ky@lead-finder
+DTSTAMP:20261214T052616Z
+DTSTART:20270124T150000
+DTEND:20270124T153000
+SUMMARY:Call lead: Shelby Inks (Lexington KY)
+LOCATION:3159 Beaumont Centre Cir 150 Studio #118\, Lexington\, KY 40513
+DESCRIPTION:Contact: unknown - ask on call\nPhone: n/a\nEmail: not found\nT
+ ier: Growth ($1\,800 build + $299/mo)\nScore: 71.5  |  No-website confiden
+ ce: 92.0%  |  Buyer signal: 51\nAffordability: Established - good fit for 
+ Growth\nNiche: tattoo shop  |  City: Lexington KY\nAddress: 3159 Beaumont 
+ Centre Cir 150 Studio #118\, Lexington\, KY 40513\nSocials: facebook: http
+ s://www.facebook.com/BlackSwannTattoo/ | instagram: https://www.instagram.
+ com/shelby.inks/\nDashboard: https://arjunganesh2011.github.io/lead-finder
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mcnulty-lawn-service-llc-virginia-beach-va@lead-finder
+DTSTAMP:20261214T052616Z
+DTSTART:20270124T180000
+DTEND:20270124T183000
+SUMMARY:Call lead: McNulty Lawn Service\, LLC (Virginia Beach VA)
+LOCATION:1016 Princess Anne Rd\, Virginia Beach\, VA 23457
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (757) 406-0962\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.0  |  No-website
+  confidence: 92.0%  |  Buyer signal: 40\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: lawn care service  |  City: Virginia Beach
+  VA\nAddress: 1016 Princess Anne Rd\, Virginia Beach\, VA 23457\nDashboard
+ : https://arjunganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
