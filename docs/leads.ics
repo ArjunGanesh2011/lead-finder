@@ -8,68 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:christian-s-clips-springfield-mo-barber-springfield-mo@lead-finder
-DTSTAMP:20261008T203025Z
-DTSTART:20261209T090000
-DTEND:20261209T093000
-SUMMARY:Call lead: Christian’s Clips | Springfield MO Barber (Springfield
-  MO)
-LOCATION:1925 E Bennett St J\, Springfield\, MO 65804
-DESCRIPTION:Contact: unknown - ask on call\nPhone: n/a\nEmail: not found\nT
- ier: Growth ($1\,800 build + $299/mo)\nScore: 72.5  |  No-website confiden
- ce: 92.0%  |  Buyer signal: 53\nAffordability: Established - good fit for 
- Growth\nNiche: barbershop  |  City: Springfield MO\nAddress: 1925 E Bennet
- t St J\, Springfield\, MO 65804\nDashboard: https://arjunganesh2011.github
- .io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:noah-s-bark-dog-grooming-des-moines-ia@lead-finder
-DTSTAMP:20261008T203025Z
-DTSTART:20261209T150000
-DTEND:20261209T153000
-SUMMARY:Call lead: Noah's Bark Dog Grooming (Des Moines IA)
-LOCATION:5191 Maple Dr suite n\, Pleasant Hill\, IA 50327
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (515) 480-2047\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 59.0  |  No-website
-  confidence: 80.0%  |  Buyer signal: 38\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: dog grooming  |  City: Des Moines IA\nAddr
- ess: 5191 Maple Dr suite n\, Pleasant Hill\, IA 50327\nSocials: facebook: 
- https://www.facebook.com/share/1Awrn1niH6/\nDashboard: https://arjunganesh
- 2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:premier-group-insurance-of-colorado-springs-colorado-springs-co@lead-finder
-DTSTAMP:20261009T195936Z
-DTSTART:20261209T180000
-DTEND:20261209T183000
-SUMMARY:Call lead: Premier Group Insurance of Colorado Springs (Colorado Sp
- rings CO)
-LOCATION:634 S Academy Blvd\, Colorado Springs\, CO 80910
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (719) 368-6182\nEmail: n
- ot found\nTier: Premium ($3\,500 build + $499/mo)\nScore: 84.5  |  No-webs
- ite confidence: 92.0%  |  Buyer signal: 77\nAffordability: High earner - c
- omfortably fits Premium\nNiche: insurance agency  |  City: Colorado Spring
- s CO\nAddress: 634 S Academy Blvd\, Colorado Springs\, CO 80910\nSocials: 
- yelp: https://www.yelp.com/biz/premier-group-insurance-of-colorado-springs
- -colorado-springs\nDashboard: https://arjunganesh2011.github.io/lead-finde
- r/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:loz-studio-jacksonville-fl@lead-finder
 DTSTAMP:20261009T195936Z
 DTSTART:20261210T090000
@@ -2892,6 +2830,25 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (623) 696-2016\nEmail: n
   - best pitched Starter\nNiche: massage therapist  |  City: Omaha NE\nAddr
  ess: 503 Ohio Avenue\, Omaha\, NE 68104\nDashboard: https://arjunganesh201
  1.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-wayne-auto-works-fort-wayne-in@lead-finder
+DTSTAMP:20261216T222952Z
+DTSTART:20270127T090000
+DTEND:20270127T093000
+SUMMARY:Call lead: Fort Wayne Auto Works (Fort Wayne IN)
+LOCATION:2800 Wayne Trce\, Fort Wayne\, IN 46803
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (260) 298-9346\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 64.0  |  No-websi
+ te confidence: 80.0%  |  Buyer signal: 48\nAffordability: Established - go
+ od fit for Growth\nNiche: auto repair shop  |  City: Fort Wayne IN\nAddres
+ s: 2800 Wayne Trce\, Fort Wayne\, IN 46803\nDashboard: https://arjunganesh
+ 2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
