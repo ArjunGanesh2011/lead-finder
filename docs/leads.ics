@@ -8,50 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:patco-ac-service-mobile-al@lead-finder
-DTSTAMP:20261008T203025Z
-DTSTART:20261208T150000
-DTEND:20261208T153000
-SUMMARY:Call lead: Patco AC Service (Mobile AL)
-LOCATION:4457 Halls Mill Rd\, Mobile\, AL 36693
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (251) 660-9595\nEmail: n
- ot found\nTier: Premium ($3\,500 build + $499/mo)\nScore: 88.0  |  No-webs
- ite confidence: 92.0%  |  Buyer signal: 84\nAffordability: High earner - c
- omfortably fits Premium\nNiche: HVAC company  |  City: Mobile AL\nAddress:
-  4457 Halls Mill Rd\, Mobile\, AL 36693\nSocials: yelp: https://www.yelp.c
- om/biz/patco-ac-service-mobile | facebook: https://www.facebook.com/PATCOA
- C/posts/beat-the-heat-with-patco-ac-service-in-mobile-al-our-emergency-ser
- vice-is-just-a/893940796086032/\nDashboard: https://arjunganesh2011.github
- .io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:el-barbershop-llc-springfield-mo@lead-finder
-DTSTAMP:20261008T203025Z
-DTSTART:20261208T180000
-DTEND:20261208T183000
-SUMMARY:Call lead: El Barbershop LLC (Springfield MO)
-LOCATION:1318 W Sunshine St\, Springfield\, MO 65807
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (805) 318-0134\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 77.5  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 63\nAffordability: Established - go
- od fit for Growth\nNiche: barbershop  |  City: Springfield MO\nAddress: 13
- 18 W Sunshine St\, Springfield\, MO 65807\nSocials: facebook: https://www.
- facebook.com/elbarbershopllc/ | tiktok: https://www.tiktok.com/discover/el
- -barbershop-llc-springfield-mo | instagram: https://www.instagram.com/expl
- ore/locations/113730571217193/el-barbershop-llc/recent/\nDashboard: https:
- //arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:christian-s-clips-springfield-mo-barber-springfield-mo@lead-finder
 DTSTAMP:20261008T203025Z
 DTSTART:20261209T090000
@@ -2898,6 +2854,44 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (251) 724-3052\nEmail: n
  4126 Government Blvd B\, Mobile\, AL 36693\nSocials: facebook: https://www
  .facebook.com/share/1DJobYknad/?mibextid=wwXIfr\nDashboard: https://arjung
  anesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jc-s-auto-center-roland-s-radiator-worcester-ma@lead-finder
+DTSTAMP:20261216T071717Z
+DTSTART:20270126T150000
+DTEND:20270126T153000
+SUMMARY:Call lead: JC’s Auto Center / Roland’s Radiator (Worcester MA)
+LOCATION:51 Summer St\, Worcester\, MA 01608
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (508) 752-6118\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 72.0  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 52\nAffordability: Established - go
+ od fit for Growth\nNiche: auto repair shop  |  City: Worcester MA\nAddress
+ : 51 Summer St\, Worcester\, MA 01608\nDashboard: https://arjunganesh2011.
+ github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jessica-massage-and-spa-omaha-ne@lead-finder
+DTSTAMP:20261216T071717Z
+DTSTART:20270126T180000
+DTEND:20270126T183000
+SUMMARY:Call lead: Jessica Massage and Spa (Omaha NE)
+LOCATION:503 Ohio Avenue\, Omaha\, NE 68104
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (623) 696-2016\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 55.0  |  No-website
+  confidence: 80.0%  |  Buyer signal: 30\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: massage therapist  |  City: Omaha NE\nAddr
+ ess: 503 Ohio Avenue\, Omaha\, NE 68104\nDashboard: https://arjunganesh201
+ 1.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
