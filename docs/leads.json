@@ -1,10 +1,39 @@
 {
-  "generated": "2026-12-16T22:29:52.127427+00:00",
+  "generated": "2026-12-17T19:30:57.237956+00:00",
   "count": 300,
   "new_today": 1,
-  "queries_used_this_month": 480,
+  "queries_used_this_month": 510,
   "query_budget": 950,
   "leads": [
+    {
+      "business_name": "The Roof Doctor, LLC",
+      "niche": "roofing company",
+      "city": "Las Vegas NV",
+      "slug": "the-roof-doctor-llc-las-vegas-nv",
+      "phone": "(702) 251-7663",
+      "email": null,
+      "contact_name": null,
+      "instagram": null,
+      "address": "5000 W Oakey Blvd, Las Vegas, NV 89146",
+      "maps_url": "https://maps.google.com/?cid=662201245901096100&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4,
+      "review_count": 64,
+      "description": "Fortunately, The Roof Doctor, LLC has over 35 years of experience replacing roofs in Las Vegas.",
+      "socials": {
+        "yelp": "https://www.yelp.com/biz/the-roof-doctor-las-vegas-2",
+        "facebook": "https://www.facebook.com/p/The-Roof-Doctor-LLC-100076008507228/"
+      },
+      "no_website_confidence": 92.0,
+      "buyer_signal_score": 52,
+      "affordability": "Established - good fit for Growth",
+      "overall_score": 72.0,
+      "suggested_tier": "Growth",
+      "suggested_price": "$1,800 build + $299/mo",
+      "added": "2026-12-17",
+      "logo_image": null,
+      "palette": null,
+      "prompt_file": "prompts/the-roof-doctor-llc-las-vegas-nv.md"
+    },
     {
       "business_name": "Fort Wayne Auto Works",
       "niche": "auto repair shop",
@@ -8075,32 +8104,6 @@
       "logo_image": null,
       "palette": null,
       "prompt_file": "prompts/bridal-by-victoria-richmond-va.md"
-    },
-    {
-      "business_name": "Security-Plus Locksmith Services",
-      "niche": "locksmith",
-      "city": "Milwaukee WI",
-      "slug": "security-plus-locksmith-services-milwaukee-wi",
-      "phone": "(414) 282-7778",
-      "email": null,
-      "contact_name": null,
-      "instagram": null,
-      "address": "4145 W Loomis Rd, Greenfield, WI 53221",
-      "maps_url": "https://maps.google.com/?cid=18243558345874832623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "rating": 4.8,
-      "review_count": 114,
-      "description": "Security Plus Locksmith is a company that operates in the Security Products & Services industry. It employs 10to19 people and has 1Mto5M of revenue. The company is headquartered in Milwaukee, Wisconsin.Explore moreSecurity Plus Locksmith's Social Media",
-      "socials": {},
-      "no_website_confidence": 92.0,
-      "buyer_signal_score": 59,
-      "affordability": "Established - good fit for Growth",
-      "overall_score": 75.5,
-      "suggested_tier": "Growth",
-      "suggested_price": "$1,800 build + $299/mo",
-      "added": "2026-08-31",
-      "logo_image": null,
-      "palette": null,
-      "prompt_file": "prompts/security-plus-locksmith-services-milwaukee-wi.md"
     }
   ]
 }
