@@ -8,67 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:coastal-pressure-washing-llc-new-orleans-la@lead-finder
-DTSTAMP:20261011T192115Z
-DTSTART:20261213T090000
-DTEND:20261213T093000
-SUMMARY:Call lead: Coastal Pressure Washing LLC (New Orleans LA)
-LOCATION:6048 Catina St\, New Orleans\, LA 70124
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (504) 919-5111\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.0  |  No-website
-  confidence: 92.0%  |  Buyer signal: 40\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: pressure washing  |  City: New Orleans LA\
- nAddress: 6048 Catina St\, New Orleans\, LA 70124\nSocials: facebook: http
- s://www.facebook.com/61565428210353/?locale=vi_VN\nDashboard: https://arju
- nganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:house-of-flowers-and-more-el-paso-tx@lead-finder
-DTSTAMP:20261011T192115Z
-DTSTART:20261213T150000
-DTEND:20261213T153000
-SUMMARY:Call lead: House of Flowers and MORE (El Paso TX)
-LOCATION:7921 N Loop Dr\, El Paso\, TX 79915
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (915) 273-5398\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 63.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 35\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: florist  |  City: El Paso TX\nAddress: 792
- 1 N Loop Dr\, El Paso\, TX 79915\nSocials: facebook: https://www.facebook.
- com/p/House-of-Flowers-and-More-Wholesales-100063321521991/ | instagram: h
- ttps://www.instagram.com/explore/locations/140215520045498/house-of-flower
- s-and-more-wholesales/\nDashboard: https://arjunganesh2011.github.io/lead-
- finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:five-star-fort-worth-appliance-repair-fort-worth-tx@lead-finder
-DTSTAMP:20261011T192115Z
-DTSTART:20261213T180000
-DTEND:20261213T183000
-SUMMARY:Call lead: Five Star Fort Worth Appliance Repair (Fort Worth TX)
-LOCATION:339 Houston St\, Fort Worth\, TX 76102
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (817) 753-4320\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 62.0  |  No-website
-  confidence: 80.0%  |  Buyer signal: 44\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Fort Worth TX\n
- Address: 339 Houston St\, Fort Worth\, TX 76102\nDashboard: https://arjung
- anesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:melvin-s-electric-richmond-va@lead-finder
 DTSTAMP:20261012T222343Z
 DTSTART:20261214T090000
@@ -2693,6 +2632,48 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (702) 251-7663\nEmail: n
  .com/biz/the-roof-doctor-las-vegas-2 | facebook: https://www.facebook.com/
  p/The-Roof-Doctor-LLC-100076008507228/\nDashboard: https://arjunganesh2011
  .github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luxe-nails-lounge-toledo-oh@lead-finder
+DTSTAMP:20261220T190408Z
+DTSTART:20270127T180000
+DTEND:20270127T183000
+SUMMARY:Call lead: Luxe Nails Lounge (Toledo OH)
+LOCATION:26611 N Dixie Hwy #131\, Perrysburg\, OH 43551
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (567) 330-1166\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 79.0  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 66\nAffordability: Established - go
+ od fit for Growth\nNiche: nail salon  |  City: Toledo OH\nAddress: 26611 N
+  Dixie Hwy #131\, Perrysburg\, OH 43551\nSocials: yelp: https://www.yelp.c
+ om/search?cflt=othersalons&find_loc=Oregon%2C+OH+43616 | instagram: https:
+ //www.instagram.com/luxenailsloungeohio/\nDashboard: https://arjunganesh20
+ 11.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wonder-window-washers-chattanooga-tn@lead-finder
+DTSTAMP:20261220T190408Z
+DTSTART:20270128T090000
+DTEND:20270128T093000
+SUMMARY:Call lead: Wonder Window Washers (Chattanooga TN)
+LOCATION:4605 Shawhan Rd\, Chattanooga\, TN 37411
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (423) 320-1542\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 65.0  |  No-website
+  confidence: 92.0%  |  Buyer signal: 38\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: window cleaning  |  City: Chattanooga TN\n
+ Address: 4605 Shawhan Rd\, Chattanooga\, TN 37411\nSocials: yelp: https://
+ www.yelp.com/biz/wonder-window-washers-chattanooga | facebook: https://www
+ .facebook.com/100069580146418/about/\nDashboard: https://arjunganesh2011.g
+ ithub.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
