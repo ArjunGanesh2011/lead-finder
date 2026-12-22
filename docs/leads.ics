@@ -8,65 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:ez-clean-carpet-cleaning-salt-lake-city-ut@lead-finder
-DTSTAMP:20261013T203007Z
-DTSTART:20261215T090000
-DTEND:20261215T093000
-SUMMARY:Call lead: EZ Clean Carpet Cleaning (Salt Lake City UT)
-LOCATION:3590 S 6400 W\, West Valley City\, UT 84128
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (385) 218-3192\nEmail: e
- zcleanslc@gmail.com\nTier: Growth ($1\,800 build + $299/mo)\nScore: 73.0  
- |  No-website confidence: 92.0%  |  Buyer signal: 54\nAffordability: Estab
- lished - good fit for Growth\nNiche: carpet cleaning  |  City: Salt Lake C
- ity UT\nAddress: 3590 S 6400 W\, West Valley City\, UT 84128\nSocials: yel
- p: https://www.yelp.com/biz/ez-clean-carpet-cleaning-west-valley | faceboo
- k: https://www.facebook.com/EZcleanSLC/\nDashboard: https://arjunganesh201
- 1.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:patty-hustle-food-truck-fort-wayne-in@lead-finder
-DTSTAMP:20261013T203007Z
-DTSTART:20261215T150000
-DTEND:20261215T153000
-SUMMARY:Call lead: Patty Hustle food truck (Fort Wayne IN)
-LOCATION:13925 IN-14\, Fort Wayne\, IN 46814
-DESCRIPTION:Contact: unknown - ask on call\nPhone: n/a\nEmail: not found\nT
- ier: Starter ($800 build + $150/mo)\nScore: 56.5  |  No-website confidence
- : 80.0%  |  Buyer signal: 33\nAffordability: Lean / early-stage - best pit
- ched Starter\nNiche: food truck  |  City: Fort Wayne IN\nAddress: 13925 IN
- -14\, Fort Wayne\, IN 46814\nDashboard: https://arjunganesh2011.github.io/
- lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:noah-dayton-appliance-repair-dayton-oh@lead-finder
-DTSTAMP:20261013T203007Z
-DTSTART:20261215T180000
-DTEND:20261215T183000
-SUMMARY:Call lead: Noah Dayton Appliance Repair (Dayton OH)
-LOCATION:1 S Main St #800\, Dayton\, OH 45402
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (928) 437-5118\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 53.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 27\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Dayton OH\nAddr
- ess: 1 S Main St #800\, Dayton\, OH 45402\nDashboard: https://arjunganesh2
- 011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:desi-cravings-indian-food-truck-fort-wayne-in@lead-finder
 DTSTAMP:20261013T203007Z
 DTSTART:20261216T090000
@@ -2698,6 +2639,65 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (229) 207-9111\nEmail: n
   - best pitched Starter\nNiche: fence company  |  City: Chattanooga TN\nAd
  dress: 3510 Cummings Rd\, Chattanooga\, TN 37419\nDashboard: https://arjun
  ganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:xcel-barbershop-birmingham-al@lead-finder
+DTSTAMP:20261222T204113Z
+DTSTART:20270129T180000
+DTEND:20270129T183000
+SUMMARY:Call lead: Xcel Barbershop (Birmingham AL)
+LOCATION:231 State Farm Pkwy\, Birmingham\, AL 35209
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (205) 255-4023\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 69.0  |  No-website
+  confidence: 92.0%  |  Buyer signal: 46\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: barbershop  |  City: Birmingham AL\nAddres
+ s: 231 State Farm Pkwy\, Birmingham\, AL 35209\nSocials: instagram: https:
+ //www.instagram.com/xcelbarbershop/reels/ | facebook: https://www.facebook
+ .com/61577680477957/?locale=zh_CN\nDashboard: https://arjunganesh2011.gith
+ ub.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:next-level-grooming-barbershop-birmingham-al@lead-finder
+DTSTAMP:20261222T204113Z
+DTSTART:20270130T090000
+DTEND:20270130T093000
+SUMMARY:Call lead: Next Level Grooming Barbershop (Birmingham AL)
+LOCATION:728 3rd Ave W Ste A\, Birmingham\, AL 35204
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (205) 307-9711\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 59.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 39\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: barbershop  |  City: Birmingham AL\nAddres
+ s: 728 3rd Ave W Ste A\, Birmingham\, AL 35204\nDashboard: https://arjunga
+ nesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shaghaf-gift-shop-milwaukee-wi@lead-finder
+DTSTAMP:20261222T204113Z
+DTSTART:20270130T150000
+DTEND:20270130T153000
+SUMMARY:Call lead: SHAGHAF GIFT SHOP (Milwaukee WI)
+LOCATION:5667 S 27th St\, Milwaukee\, WI 53221
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (313) 909-3759\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 59.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 39\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: gift shop  |  City: Milwaukee WI\nAddress:
+  5667 S 27th St\, Milwaukee\, WI 53221\nDashboard: https://arjunganesh2011
+ .github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
