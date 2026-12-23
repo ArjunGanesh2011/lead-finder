@@ -8,63 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:desi-cravings-indian-food-truck-fort-wayne-in@lead-finder
-DTSTAMP:20261013T203007Z
-DTSTART:20261216T090000
-DTEND:20261216T093000
-SUMMARY:Call lead: Desi Cravings - Indian Food Truck (Fort Wayne IN)
-LOCATION:909 E Coliseum Blvd\, Fort Wayne\, IN 46805
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (260) 446-5648\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 52.0  |  No-website
-  confidence: 80.0%  |  Buyer signal: 24\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: food truck  |  City: Fort Wayne IN\nAddres
- s: 909 E Coliseum Blvd\, Fort Wayne\, IN 46805\nDashboard: https://arjunga
- nesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:quannies-quality-pet-grooming-llc-lexington-ky@lead-finder
-DTSTAMP:20261014T191052Z
-DTSTART:20261216T150000
-DTEND:20261216T153000
-SUMMARY:Call lead: Quannies Quality Pet Grooming LLC (Lexington KY)
-LOCATION:169 E Reynolds Rd Ste 100 c\, Lexington\, KY 40517
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (859) 436-7776\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 70.0  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 48\nAffordability: Established - go
- od fit for Growth\nNiche: dog grooming  |  City: Lexington KY\nAddress: 16
- 9 E Reynolds Rd Ste 100 c\, Lexington\, KY 40517\nDashboard: https://arjun
- ganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:michigan-junk-removal-dumpster-rental-detroit-mi@lead-finder
-DTSTAMP:20261014T191052Z
-DTSTART:20261216T180000
-DTEND:20261216T183000
-SUMMARY:Call lead: MICHIGAN JUNK REMOVAL & DUMPSTER RENTAL (Detroit MI)
-LOCATION:6103 Wayne Rd\, Romulus\, MI 48174
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (734) 934-2019\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 68.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 56\nAffordability: Established - go
- od fit for Growth\nNiche: junk removal  |  City: Detroit MI\nAddress: 6103
-  Wayne Rd\, Romulus\, MI 48174\nDashboard: https://arjunganesh2011.github.
- io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:stephanie-s-colors-gift-shop-greensboro-nc@lead-finder
 DTSTAMP:20261014T191052Z
 DTSTART:20261217T090000
