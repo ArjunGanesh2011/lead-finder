@@ -1,10 +1,39 @@
 {
-  "generated": "2026-12-23T20:27:28.453809+00:00",
+  "generated": "2026-12-24T20:28:18.405615+00:00",
   "count": 300,
-  "new_today": 0,
-  "queries_used_this_month": 690,
+  "new_today": 1,
+  "queries_used_this_month": 720,
   "query_budget": 950,
   "leads": [
+    {
+      "business_name": "Dream Dress Bridal",
+      "niche": "bridal shop",
+      "city": "Dayton OH",
+      "slug": "dream-dress-bridal-dayton-oh",
+      "phone": "(717) 882-6262",
+      "email": null,
+      "contact_name": null,
+      "instagram": "https://www.instagram.com/dreamdress_bridal?igsh=MXZzeDl5bDVlN2VubQ%3D%3D&utm_source=qr",
+      "address": "7750 Brandt Pike, Huber Heights, OH 45424",
+      "maps_url": "https://maps.google.com/?cid=12084448737440167402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "review_count": 35,
+      "description": "My Dream Dress features today's top and emerging bridal couture designers, including a number whose work is shown exclusively at My Dream\u2026",
+      "socials": {
+        "yelp": "https://www.yelp.com/biz/my-dream-dress-bridal-salon-west-bloomfield",
+        "instagram": "https://www.instagram.com/dreamdress_bridal?igsh=MXZzeDl5bDVlN2VubQ%3D%3D&utm_source=qr"
+      },
+      "no_website_confidence": 92.0,
+      "buyer_signal_score": 50,
+      "affordability": "Established - good fit for Growth",
+      "overall_score": 71.0,
+      "suggested_tier": "Growth",
+      "suggested_price": "$1,800 build + $299/mo",
+      "added": "2026-12-24",
+      "logo_image": null,
+      "palette": null,
+      "prompt_file": "prompts/dream-dress-bridal-dayton-oh.md"
+    },
     {
       "business_name": "Xcel Barbershop",
       "niche": "barbershop",
@@ -8085,34 +8114,6 @@
       "logo_image": null,
       "palette": null,
       "prompt_file": "prompts/eleven11soul-worcester-ma.md"
-    },
-    {
-      "business_name": "Stewarts Tree Service: Est 1980",
-      "niche": "tree service",
-      "city": "Indianapolis IN",
-      "slug": "stewarts-tree-service-est-1980-indianapolis-in",
-      "phone": "(317) 322-8367",
-      "email": null,
-      "contact_name": null,
-      "instagram": null,
-      "address": "1917 S Franklin Rd, Indianapolis, IN 46239",
-      "maps_url": "https://maps.google.com/?cid=14086091433391191101&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "rating": 4.7,
-      "review_count": 124,
-      "description": "Stewarts Tree Service: Est 1980 is a Tree service located in 1917 S Franklin Rd, Indianapolis, IN 46239. Stewarts Tree Service: Est 1980 has an average rating of 4.6 from 105 reviews.",
-      "socials": {
-        "facebook": "https://www.facebook.com/stewartstreeservice1917/about"
-      },
-      "no_website_confidence": 92.0,
-      "buyer_signal_score": 65,
-      "affordability": "Established - good fit for Growth",
-      "overall_score": 78.5,
-      "suggested_tier": "Growth",
-      "suggested_price": "$1,800 build + $299/mo",
-      "added": "2026-09-03",
-      "logo_image": null,
-      "palette": null,
-      "prompt_file": "prompts/stewarts-tree-service-est-1980-indianapolis-in.md"
     }
   ]
 }

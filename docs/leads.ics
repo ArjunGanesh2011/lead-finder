@@ -8,67 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:stephanie-s-colors-gift-shop-greensboro-nc@lead-finder
-DTSTAMP:20261014T191052Z
-DTSTART:20261217T090000
-DTEND:20261217T093000
-SUMMARY:Call lead: Stephanie's Colors Gift shop (Greensboro NC)
-LOCATION:Town Center\, 410 Four Seasons Blvd store 120\, Greensboro\, NC 27
- 407
-DESCRIPTION:Contact: unknown - ask on call\nPhone: n/a\nEmail: not found\nT
- ier: Starter ($800 build + $150/mo)\nScore: 58.0  |  No-website confidence
- : 80.0%  |  Buyer signal: 36\nAffordability: Lean / early-stage - best pit
- ched Starter\nNiche: gift shop  |  City: Greensboro NC\nAddress: Town Cent
- er\, 410 Four Seasons Blvd store 120\, Greensboro\, NC 27407\nSocials: ins
- tagram: https://www.instagram.com/steph_colors/\nDashboard: https://arjung
- anesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:flamingo-rd-co-boutique-gift-shop-greensboro-nc@lead-finder
-DTSTAMP:20261014T191052Z
-DTSTART:20261217T150000
-DTEND:20261217T153000
-SUMMARY:Call lead: Flamingo Rd & Co - Boutique & Gift Shop (Greensboro NC)
-LOCATION:5828 N Church St ste d\, Greensboro\, NC 27455
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (336) 441-2700\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 56.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 33\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: gift shop  |  City: Greensboro NC\nAddress
- : 5828 N Church St ste d\, Greensboro\, NC 27455\nSocials: facebook: https
- ://www.facebook.com/profile/php?I'd=61572628809285\nDashboard: https://arj
- unganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:house-of-dreams-boutique-de-quincea-eras-memphis-tn@lead-finder
-DTSTAMP:20261015T185307Z
-DTSTART:20261217T180000
-DTEND:20261217T183000
-SUMMARY:Call lead: House of Dreams/ Boutique de Quinceañeras (Memphis TN)
-LOCATION:4352 Stage Rd Ste 2\, Memphis\, TN 38128
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (901) 644-8226\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 68.0  |  No-website
-  confidence: 92.0%  |  Buyer signal: 44\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: bridal shop  |  City: Memphis TN\nAddress:
-  4352 Stage Rd Ste 2\, Memphis\, TN 38128\nSocials: instagram: https://www
- .instagram.com/popular/house-of-dreams-boutique-de-quincea%C3%B1eras-photo
- s/\nDashboard: https://arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:bowlin-accounting-payroll-llc-shreveport-la@lead-finder
 DTSTAMP:20261016T183732Z
 DTSTART:20261218T090000
@@ -2641,6 +2580,27 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (313) 909-3759\nEmail: n
   - best pitched Starter\nNiche: gift shop  |  City: Milwaukee WI\nAddress:
   5667 S 27th St\, Milwaukee\, WI 53221\nDashboard: https://arjunganesh2011
  .github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dream-dress-bridal-dayton-oh@lead-finder
+DTSTAMP:20261224T202818Z
+DTSTART:20270130T180000
+DTEND:20270130T183000
+SUMMARY:Call lead: Dream Dress Bridal (Dayton OH)
+LOCATION:7750 Brandt Pike\, Huber Heights\, OH 45424
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (717) 882-6262\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 71.0  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 50\nAffordability: Established - go
+ od fit for Growth\nNiche: bridal shop  |  City: Dayton OH\nAddress: 7750 B
+ randt Pike\, Huber Heights\, OH 45424\nSocials: yelp: https://www.yelp.com
+ /biz/my-dream-dress-bridal-salon-west-bloomfield | instagram: https://www.
+ instagram.com/dreamdress_bridal?igsh=MXZzeDl5bDVlN2VubQ%3D%3D&utm_source=q
+ r\nDashboard: https://arjunganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
