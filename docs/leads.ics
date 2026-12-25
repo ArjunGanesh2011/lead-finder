@@ -8,67 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:bowlin-accounting-payroll-llc-shreveport-la@lead-finder
-DTSTAMP:20261016T183732Z
-DTSTART:20261218T090000
-DTEND:20261218T093000
-SUMMARY:Call lead: Bowlin Accounting & Payroll LLC (Shreveport LA)
-LOCATION:12026 Mansfield Rd\, Keithville\, LA 71047
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (318) 655-3049\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 64.5  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 49\nAffordability: Established - go
- od fit for Growth\nNiche: bookkeeping service  |  City: Shreveport LA\nAdd
- ress: 12026 Mansfield Rd\, Keithville\, LA 71047\nSocials: facebook: https
- ://www.facebook.com/share/1CFAJt2Ucq/?mibextid=wwXIfr\nDashboard: https://
- arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:grace-professional-service-shreveport-la@lead-finder
-DTSTAMP:20261016T183732Z
-DTSTART:20261218T150000
-DTEND:20261218T153000
-SUMMARY:Call lead: Grace Professional Service (Shreveport LA)
-LOCATION:9314 Normandie Dr\, Shreveport\, LA 71118
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (318) 562-3596\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 62.0  |  No-website
-  confidence: 92.0%  |  Buyer signal: 32\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: bookkeeping service  |  City: Shreveport L
- A\nAddress: 9314 Normandie Dr\, Shreveport\, LA 71118\nSocials: facebook: 
- https://www.facebook.com/GRACEBookkeepingNotary/\nDashboard: https://arjun
- ganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:stp-images-photography-studio-houston-tx@lead-finder
-DTSTAMP:20261017T174544Z
-DTSTART:20261218T180000
-DTEND:20261218T183000
-SUMMARY:Call lead: STP Images Photography Studio (Houston TX)
-LOCATION:3420 Rusk St #16\, Houston\, TX 77003
-DESCRIPTION:Contact: Todd Parker\nPhone: n/a\nEmail: todd@stpimages.com\nTi
- er: Growth ($1\,800 build + $299/mo)\nScore: 74.5  |  No-website confidenc
- e: 92.0%  |  Buyer signal: 57\nAffordability: Established - good fit for G
- rowth\nNiche: photography studio  |  City: Houston TX\nAddress: 3420 Rusk 
- St #16\, Houston\, TX 77003\nSocials: yelp: https://www.yelp.com/biz/stp-i
- mages-photography-studio-houston-3 | facebook: https://www.facebook.com/st
- pimagesphotographystudio/\nDashboard: https://arjunganesh2011.github.io/le
- ad-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:rope-and-rig-tree-removal-llc-mobile-al@lead-finder
 DTSTAMP:20261017T174544Z
 DTSTART:20261219T090000
@@ -2601,6 +2540,47 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (717) 882-6262\nEmail: n
  /biz/my-dream-dress-bridal-salon-west-bloomfield | instagram: https://www.
  instagram.com/dreamdress_bridal?igsh=MXZzeDl5bDVlN2VubQ%3D%3D&utm_source=q
  r\nDashboard: https://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-construction-solutions-nashville-tn@lead-finder
+DTSTAMP:20261225T202450Z
+DTSTART:20270131T090000
+DTEND:20270131T093000
+SUMMARY:Call lead: Nashville Construction Solutions (Nashville TN)
+LOCATION:615 Main St Ste M20\, Nashville\, TN 37206
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (931) 954-2836\nEmail: n
+ ashvilleconstructionsolutions@gmail.com\nTier: Growth ($1\,800 build + $29
+ 9/mo)\nScore: 79.5  |  No-website confidence: 92.0%  |  Buyer signal: 67\n
+ Affordability: Established - good fit for Growth\nNiche: general contracto
+ r  |  City: Nashville TN\nAddress: 615 Main St Ste M20\, Nashville\, TN 37
+ 206\nSocials: facebook: https://www.facebook.com/Nashvilleconstructionsolu
+ tions615/ | instagram: https://www.instagram.com/nashvilleconstructionsolu
+ tions/ | yelp: https://www.yelp.com/biz/nashville-construction-solutions-n
+ ashville\nDashboard: https://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kingdom-cutz-barbershop-worcester-worcester-ma@lead-finder
+DTSTAMP:20261225T202450Z
+DTSTART:20270131T150000
+DTEND:20270131T153000
+SUMMARY:Call lead: Kingdom Cutz Barbershop - Worcester (Worcester MA)
+LOCATION:409 Shrewsbury St\, Worcester\, MA 01604
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (774) 437-3856\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 65.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 39\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: barbershop  |  City: Worcester MA\nAddress
+ : 409 Shrewsbury St\, Worcester\, MA 01604\nDashboard: https://arjunganesh
+ 2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
