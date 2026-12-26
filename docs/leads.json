@@ -1,10 +1,38 @@
 {
-  "generated": "2026-12-25T20:24:50.405513+00:00",
+  "generated": "2026-12-26T19:17:00.800754+00:00",
   "count": 300,
-  "new_today": 2,
-  "queries_used_this_month": 750,
+  "new_today": 1,
+  "queries_used_this_month": 780,
   "query_budget": 950,
   "leads": [
+    {
+      "business_name": "All Paws Fur Ny!",
+      "niche": "pet boarding",
+      "city": "Shreveport LA",
+      "slug": "all-paws-fur-ny-shreveport-la",
+      "phone": "(318) 820-2069",
+      "email": null,
+      "contact_name": null,
+      "instagram": null,
+      "address": "Quail Ridge Blvd, Shreveport, LA 71129",
+      "maps_url": "https://maps.google.com/?cid=16260108981206795213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": null,
+      "review_count": null,
+      "description": "Create an account or log into Facebook. Connect with friends, family and other people you know. Share photos and videos, send messages and get updates.",
+      "socials": {
+        "facebook": "https://www.facebook.com/61573133844797/posts/why-choose-all-paws-fur-nylsince-a-very-young-age-ive-loved-animals-of-all-kinds/122189018588771128/"
+      },
+      "no_website_confidence": 92.0,
+      "buyer_signal_score": 25,
+      "affordability": "Lean / early-stage - best pitched Starter",
+      "overall_score": 58.5,
+      "suggested_tier": "Starter",
+      "suggested_price": "$800 build + $150/mo",
+      "added": "2026-12-26",
+      "logo_image": null,
+      "palette": null,
+      "prompt_file": "prompts/all-paws-fur-ny-shreveport-la.md"
+    },
     {
       "business_name": "Nashville Construction Solutions",
       "niche": "general contractor",
@@ -8092,32 +8120,6 @@
       "logo_image": null,
       "palette": null,
       "prompt_file": "prompts/state-flow-massage-st-louis-mo.md"
-    },
-    {
-      "business_name": "Shreveport Appliance Repair Elite",
-      "niche": "appliance repair",
-      "city": "Shreveport LA",
-      "slug": "shreveport-appliance-repair-elite-shreveport-la",
-      "phone": "(239) 610-7118",
-      "email": null,
-      "contact_name": null,
-      "instagram": null,
-      "address": "333 Texas St Suite 1334, Shreveport, LA 71101",
-      "maps_url": "https://maps.google.com/?cid=6707687901253981727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-      "rating": 5,
-      "review_count": 1,
-      "description": "",
-      "socials": {},
-      "no_website_confidence": 80.0,
-      "buyer_signal_score": 43,
-      "affordability": "Lean / early-stage - best pitched Starter",
-      "overall_score": 61.5,
-      "suggested_tier": "Starter",
-      "suggested_price": "$800 build + $150/mo",
-      "added": "2026-09-04",
-      "logo_image": null,
-      "palette": null,
-      "prompt_file": "prompts/shreveport-appliance-repair-elite-shreveport-la.md"
     }
   ]
 }

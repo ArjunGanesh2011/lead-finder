@@ -8,64 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:rope-and-rig-tree-removal-llc-mobile-al@lead-finder
-DTSTAMP:20261017T174544Z
-DTSTART:20261219T090000
-DTEND:20261219T093000
-SUMMARY:Call lead: Rope and Rig Tree Removal LLC (Mobile AL)
-LOCATION:3912 Bayfront Rd\, Mobile\, AL 36605
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (251) 307-4497\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 69.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 47\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: tree service  |  City: Mobile AL\nAddress:
-  3912 Bayfront Rd\, Mobile\, AL 36605\nSocials: facebook: https://www.face
- book.com/p/Rope-and-Rig-Tree-Removal-LLC-61583414370113/\nDashboard: https
- ://arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-low-cost-auto-insurance-group-detroit-mi@lead-finder
-DTSTAMP:20261017T174544Z
-DTSTART:20261219T150000
-DTEND:20261219T153000
-SUMMARY:Call lead: Detroit Low Cost Auto Insurance Group (Detroit MI)
-LOCATION:11000 W McNichols Rd\, Detroit\, MI 48221
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (816) 300-8728\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 68.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 56\nAffordability: Established - go
- od fit for Growth\nNiche: insurance agency  |  City: Detroit MI\nAddress: 
- 11000 W McNichols Rd\, Detroit\, MI 48221\nDashboard: https://arjunganesh2
- 011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bradsen-low-cost-auto-insurance-detroit-mi@lead-finder
-DTSTAMP:20261017T174544Z
-DTSTART:20261219T180000
-DTEND:20261219T183000
-SUMMARY:Call lead: Bradsen Low Cost Auto Insurance (Detroit MI)
-LOCATION:7310 Woodward Ave #386\, Detroit\, MI 48202
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (657) 656-3877\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 68.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 56\nAffordability: Established - go
- od fit for Growth\nNiche: insurance agency  |  City: Detroit MI\nAddress: 
- 7310 Woodward Ave #386\, Detroit\, MI 48202\nDashboard: https://arjunganes
- h2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nails-narrows-nail-salon-birmingham-al-birmingham-al@lead-finder
 DTSTAMP:20261018T175057Z
 DTSTART:20261220T090000
@@ -2581,6 +2523,27 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (774) 437-3856\nEmail: n
   - best pitched Starter\nNiche: barbershop  |  City: Worcester MA\nAddress
  : 409 Shrewsbury St\, Worcester\, MA 01604\nDashboard: https://arjunganesh
  2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:all-paws-fur-ny-shreveport-la@lead-finder
+DTSTAMP:20261226T191700Z
+DTSTART:20270131T180000
+DTEND:20270131T183000
+SUMMARY:Call lead: All Paws Fur Ny! (Shreveport LA)
+LOCATION:Quail Ridge Blvd\, Shreveport\, LA 71129
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (318) 820-2069\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 58.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 25\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: pet boarding  |  City: Shreveport LA\nAddr
+ ess: Quail Ridge Blvd\, Shreveport\, LA 71129\nSocials: facebook: https://
+ www.facebook.com/61573133844797/posts/why-choose-all-paws-fur-nylsince-a-v
+ ery-young-age-ive-loved-animals-of-all-kinds/122189018588771128/\nDashboar
+ d: https://arjunganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
