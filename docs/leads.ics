@@ -8,63 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:saint-lux-barber-studio-edgemere-el-paso-tx@lead-finder
-DTSTAMP:20261019T202239Z
-DTSTART:20261222T090000
-DTEND:20261222T093000
-SUMMARY:Call lead: Saint Lux Barber Studio Edgemere (El Paso TX)
-LOCATION:15000 Edgemere Blvd\, El Paso\, TX 79938
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (915) 336-5974\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 78.5  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 65\nAffordability: Established - go
- od fit for Growth\nNiche: barbershop  |  City: El Paso TX\nAddress: 15000 
- Edgemere Blvd\, El Paso\, TX 79938\nDashboard: https://arjunganesh2011.git
- hub.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:thy-kingdom-barbershop-el-paso-tx@lead-finder
-DTSTAMP:20261019T202239Z
-DTSTART:20261222T150000
-DTEND:20261222T153000
-SUMMARY:Call lead: Thy Kingdom Barbershop (El Paso TX)
-LOCATION:8402 Alameda Ave\, El Paso\, TX 79907
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (915) 271-1331\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 76.0  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 60\nAffordability: Established - go
- od fit for Growth\nNiche: barbershop  |  City: El Paso TX\nAddress: 8402 A
- lameda Ave\, El Paso\, TX 79907\nDashboard: https://arjunganesh2011.github
- .io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:spotless-cleaning-services-336-llc-winston-salem-nc@lead-finder
-DTSTAMP:20261019T202239Z
-DTSTART:20261222T180000
-DTEND:20261222T183000
-SUMMARY:Call lead: Spotless cleaning services 336 llc (Winston-Salem NC)
-LOCATION:500 W 5th St\, Winston-Salem\, NC 27101
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (336) 682-6306\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 75.0  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 58\nAffordability: Established - go
- od fit for Growth\nNiche: carpet cleaning  |  City: Winston-Salem NC\nAddr
- ess: 500 W 5th St\, Winston-Salem\, NC 27101\nDashboard: https://arjungane
- sh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:edge-physical-therapy-shreveport-la@lead-finder
 DTSTAMP:20261019T202239Z
 DTSTART:20261223T090000
@@ -2643,6 +2586,64 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (619) 587-7052\nEmail: n
   - best pitched Starter\nNiche: lawn care service  |  City: San Diego CA\n
  Address: 519 41st St\, San Diego\, CA 92102\nDashboard: https://arjunganes
  h2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hart-s-fine-jewelry-reno-nv@lead-finder
+DTSTAMP:20261229T214431Z
+DTSTART:20270204T180000
+DTEND:20270204T183000
+SUMMARY:Call lead: Hart's Fine Jewelry (Reno NV)
+LOCATION:294 E Moana Ln #B12\, Reno\, NV 89502
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (775) 827-4499\nEmail: j
+ eff@hartsfinejewelryreno.com\nTier: Starter ($800 build + $150/mo)\nScore:
+  66.5  |  No-website confidence: 92.0%  |  Buyer signal: 41\nAffordability
+ : Lean / early-stage - best pitched Starter\nNiche: jewelry store  |  City
+ : Reno NV\nAddress: 294 E Moana Ln #B12\, Reno\, NV 89502\nSocials: facebo
+ ok: https://www.facebook.com/hartsfinejewelry/\nDashboard: https://arjunga
+ nesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-studio-one-san-diego-ca@lead-finder
+DTSTAMP:20261229T214431Z
+DTSTART:20270205T090000
+DTEND:20270205T093000
+SUMMARY:Call lead: San Diego Studio One (San Diego CA)
+LOCATION:5228 Cushman Pl\, San Diego\, CA 92110
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (619) 872-1206\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: photography studio  |  City: San Diego CA\
+ nAddress: 5228 Cushman Pl\, San Diego\, CA 92110\nDashboard: https://arjun
+ ganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:element-pressure-washing-llc-las-vegas-nv@lead-finder
+DTSTAMP:20261229T214431Z
+DTSTART:20270205T150000
+DTEND:20270205T153000
+SUMMARY:Call lead: Element Pressure Washing LLC (Las Vegas NV)
+LOCATION:6997 Westbrook Ave\, Las Vegas\, NV 89147
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (702) 884-2832\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 64.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 37\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: pressure washing  |  City: Las Vegas NV\nA
+ ddress: 6997 Westbrook Ave\, Las Vegas\, NV 89147\nDashboard: https://arju
+ nganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
