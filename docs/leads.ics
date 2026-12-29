@@ -8,63 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:v-allure-boutique-seattle-wa@lead-finder
-DTSTAMP:20261018T175057Z
-DTSTART:20261221T090000
-DTEND:20261221T093000
-SUMMARY:Call lead: V'Allure Boutique (Seattle WA)
-LOCATION:5512 20th Ave NW\, Seattle\, WA 98107
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (206) 257-9793\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.0  |  No-website
-  confidence: 92.0%  |  Buyer signal: 40\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: boutique  |  City: Seattle WA\nAddress: 55
- 12 20th Ave NW\, Seattle\, WA 98107\nDashboard: https://arjunganesh2011.gi
- thub.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:elitefix-appliance-repair-service-nashville-tn@lead-finder
-DTSTAMP:20261018T175057Z
-DTSTART:20261221T150000
-DTEND:20261221T153000
-SUMMARY:Call lead: EliteFix Appliance Repair Service (Nashville TN)
-LOCATION:2616 Brick Church Pike\, Nashville\, TN 37207
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (615) 601-3223\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 62.0  |  No-website
-  confidence: 80.0%  |  Buyer signal: 44\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Nashville TN\nA
- ddress: 2616 Brick Church Pike\, Nashville\, TN 37207\nDashboard: https://
- arjunganesh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:harding-appliance-repair-solution-nashville-tn@lead-finder
-DTSTAMP:20261018T175057Z
-DTSTART:20261221T180000
-DTEND:20261221T183000
-SUMMARY:Call lead: Harding Appliance Repair Solution (Nashville TN)
-LOCATION:107 Heady Dr\, Nashville\, TN 37205
-DESCRIPTION:Contact: unknown - ask on call\nPhone: n/a\nEmail: not found\nT
- ier: Starter ($800 build + $150/mo)\nScore: 61.5  |  No-website confidence
- : 80.0%  |  Buyer signal: 43\nAffordability: Lean / early-stage - best pit
- ched Starter\nNiche: appliance repair  |  City: Nashville TN\nAddress: 107
-  Heady Dr\, Nashville\, TN 37205\nDashboard: https://arjunganesh2011.githu
- b.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:saint-lux-barber-studio-edgemere-el-paso-tx@lead-finder
 DTSTAMP:20261019T202239Z
 DTSTART:20261222T090000
@@ -2641,6 +2584,65 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (859) 786-4833\nEmail: n
  : 1396 W Main St\, Lexington\, KY 40508\nSocials: tiktok: https://www.tikt
  ok.com/discover/cuban-sandwich-meme-matpat\nDashboard: https://arjunganesh
  2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-small-biz-shoppe-of-spokane-spokane-wa@lead-finder
+DTSTAMP:20261229T000429Z
+DTSTART:20270203T180000
+DTEND:20270203T183000
+SUMMARY:Call lead: The Small Biz Shoppe of Spokane (Spokane WA)
+LOCATION:808 W Main Ave Lower Level\, Spokane\, WA 99201
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (509) 435-3737\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 74.0  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 56\nAffordability: Established - go
+ od fit for Growth\nNiche: gift shop  |  City: Spokane WA\nAddress: 808 W M
+ ain Ave Lower Level\, Spokane\, WA 99201\nSocials: instagram: https://www.
+ instagram.com/thesmallbizshoppespokane/ | facebook: https://www.facebook.c
+ om/p/The-Small-Biz-Shoppe-of-Spokane-61594246342066/\nDashboard: https://a
+ rjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:schnucks-south-city-floral-st-louis-mo@lead-finder
+DTSTAMP:20261229T000429Z
+DTSTART:20270204T090000
+DTEND:20270204T093000
+SUMMARY:Call lead: Schnucks South City Floral (St Louis MO)
+LOCATION:3430 S Grand Blvd\, St. Louis\, MO 63118
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (314) 772-2709\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 60.0  |  No-website
+  confidence: 92.0%  |  Buyer signal: 28\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: florist  |  City: St Louis MO\nAddress: 34
+ 30 S Grand Blvd\, St. Louis\, MO 63118\nDashboard: https://arjunganesh2011
+ .github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affordable-landscape-lawn-care-san-diego-ca@lead-finder
+DTSTAMP:20261229T000429Z
+DTSTART:20270204T150000
+DTEND:20270204T153000
+SUMMARY:Call lead: Affordable Landscape lawn care (San Diego CA)
+LOCATION:519 41st St\, San Diego\, CA 92102
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (619) 587-7052\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 58.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 25\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: lawn care service  |  City: San Diego CA\n
+ Address: 519 41st St\, San Diego\, CA 92102\nDashboard: https://arjunganes
+ h2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
