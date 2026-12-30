@@ -8,67 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:edge-physical-therapy-shreveport-la@lead-finder
-DTSTAMP:20261019T202239Z
-DTSTART:20261223T090000
-DTEND:20261223T093000
-SUMMARY:Call lead: Edge Physical Therapy (Shreveport LA)
-LOCATION:727 American Way\, Shreveport\, LA 71106
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (318) 841-0696\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 72.0  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 52\nAffordability: Established - go
- od fit for Growth\nNiche: physical therapy clinic  |  City: Shreveport LA\
- nAddress: 727 American Way\, Shreveport\, LA 71106\nSocials: facebook: htt
- ps://www.facebook.com/edgephysicaltherapy/ | yelp: https://www.yelp.com/bi
- z/the-edge-physical-therapy-shreveport\nDashboard: https://arjunganesh2011
- .github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:the-adam-shop-toledo-oh@lead-finder
-DTSTAMP:20261020T185547Z
-DTSTART:20261223T150000
-DTEND:20261223T153000
-SUMMARY:Call lead: The Adam Shop (Toledo OH)
-LOCATION:1236 N Detroit Ave Unit D\, Toledo\, OH 43607
-DESCRIPTION:Contact: unknown - ask on call\nPhone: n/a\nEmail: not found\nT
- ier: Starter ($800 build + $150/mo)\nScore: 58.0  |  No-website confidence
- : 80.0%  |  Buyer signal: 36\nAffordability: Lean / early-stage - best pit
- ched Starter\nNiche: gift shop  |  City: Toledo OH\nAddress: 1236 N Detroi
- t Ave Unit D\, Toledo\, OH 43607\nDashboard: https://arjunganesh2011.githu
- b.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:el-pana-grill-toledo-oh@lead-finder
-DTSTAMP:20261021T190710Z
-DTSTART:20261223T180000
-DTEND:20261223T183000
-SUMMARY:Call lead: El pana grill (Toledo OH)
-LOCATION:2915 Glendale Ave\, Toledo\, OH 43614
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (567) 317-5108\nEmail: e
- lpanagrill@gmail.com\nTier: Starter ($800 build + $150/mo)\nScore: 63.0  |
-   No-website confidence: 92.0%  |  Buyer signal: 34\nAffordability: Lean /
-  early-stage - best pitched Starter\nNiche: food truck  |  City: Toledo OH
- \nAddress: 2915 Glendale Ave\, Toledo\, OH 43614\nSocials: facebook: https
- ://www.facebook.com/p/El-pana-grill-61586384445672/ | instagram: https://w
- ww.instagram.com/el_pana_grill/\nDashboard: https://arjunganesh2011.github
- .io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tacos-el-paisa-2-lubbock-tx@lead-finder
 DTSTAMP:20261022T190309Z
 DTSTART:20261224T090000
@@ -2644,6 +2583,44 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (702) 884-2832\nEmail: n
   - best pitched Starter\nNiche: pressure washing  |  City: Las Vegas NV\nA
  ddress: 6997 Westbrook Ave\, Las Vegas\, NV 89147\nDashboard: https://arju
  nganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:scrub-window-cleaning-tulsa-ok@lead-finder
+DTSTAMP:20261230T233533Z
+DTSTART:20270205T180000
+DTEND:20270205T183000
+SUMMARY:Call lead: Scrub Window Cleaning (Tulsa OK)
+LOCATION:10206 East 100th Pl N\, Owasso\, OK 74055
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (918) 829-6647\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 80.0  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 68\nAffordability: Established - go
+ od fit for Growth\nNiche: window cleaning  |  City: Tulsa OK\nAddress: 102
+ 06 East 100th Pl N\, Owasso\, OK 74055\nDashboard: https://arjunganesh2011
+ .github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:arsenal-pest-control-mesa-mesa-az@lead-finder
+DTSTAMP:20261230T233533Z
+DTSTART:20270206T090000
+DTEND:20270206T093000
+SUMMARY:Call lead: Arsenal Pest Control Mesa (Mesa AZ)
+LOCATION:114 W Main St\, Mesa\, AZ 85201
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (602) 759-9019\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 71.0  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 50\nAffordability: Established - go
+ od fit for Growth\nNiche: pest control  |  City: Mesa AZ\nAddress: 114 W M
+ ain St\, Mesa\, AZ 85201\nDashboard: https://arjunganesh2011.github.io/lea
+ d-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
