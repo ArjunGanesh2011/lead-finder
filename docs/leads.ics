@@ -8,64 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:tacos-el-paisa-2-lubbock-tx@lead-finder
-DTSTAMP:20261022T190309Z
-DTSTART:20261224T090000
-DTEND:20261224T093000
-SUMMARY:Call lead: Tacos El Paisa 2 (Lubbock TX)
-LOCATION:2504 50th St\, Lubbock\, TX 79413
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (806) 853-3381\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 58.0  |  No-website
-  confidence: 92.0%  |  Buyer signal: 24\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: food truck  |  City: Lubbock TX\nAddress: 
- 2504 50th St\, Lubbock\, TX 79413\nDashboard: https://arjunganesh2011.gith
- ub.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dayton-flooring-company-dayton-oh@lead-finder
-DTSTAMP:20261023T185329Z
-DTSTART:20261224T150000
-DTEND:20261224T153000
-SUMMARY:Call lead: Dayton Flooring Company (Dayton OH)
-LOCATION:3305\, 3307 Linden Ave\, Dayton\, OH 45410
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (937) 221-9706\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 65.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 50\nAffordability: Established - go
- od fit for Growth\nNiche: flooring company  |  City: Dayton OH\nAddress: 3
- 305\, 3307 Linden Ave\, Dayton\, OH 45410\nDashboard: https://arjunganesh2
- 011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:supreme-electric-el-paso-el-paso-tx@lead-finder
-DTSTAMP:20261024T175132Z
-DTSTART:20261224T180000
-DTEND:20261224T183000
-SUMMARY:Call lead: Supreme Electric El Paso (El Paso TX)
-LOCATION:3708 Alameda Ave\, El Paso\, TX 79905
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (915) 347-9074\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 71.0  |  No-websi
- te confidence: 92.0%  |  Buyer signal: 50\nAffordability: Established - go
- od fit for Growth\nNiche: electrician  |  City: El Paso TX\nAddress: 3708 
- Alameda Ave\, El Paso\, TX 79905\nSocials: youtube: https://www.youtube.co
- m/watch?v=InI5UdMg9Io\nDashboard: https://arjunganesh2011.github.io/lead-f
- inder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:vitalguard-insurance-new-york-buffalo-ny@lead-finder
 DTSTAMP:20261024T175132Z
 DTSTART:20261225T090000
@@ -2621,6 +2563,45 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (602) 759-9019\nEmail: n
  od fit for Growth\nNiche: pest control  |  City: Mesa AZ\nAddress: 114 W M
  ain St\, Mesa\, AZ 85201\nDashboard: https://arjunganesh2011.github.io/lea
  d-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pretty-little-finds-wichita-ks-wichita-ks@lead-finder
+DTSTAMP:20261231T211240Z
+DTSTART:20270206T150000
+DTEND:20270206T153000
+SUMMARY:Call lead: Pretty Little Finds Wichita\, Ks (Wichita KS)
+LOCATION:959 N West St\, Wichita\, KS 67203
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (316) 992-4713\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 66.5  |  No-website
+  confidence: 92.0%  |  Buyer signal: 41\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: boutique  |  City: Wichita KS\nAddress: 95
+ 9 N West St\, Wichita\, KS 67203\nSocials: facebook: https://www.facebook.
+ com/p/Pretty-Little-Finds-61591089396217/ | tiktok: https://www.tiktok.com
+ /t/ZTf5aXPh7/\nDashboard: https://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:guerrero-flavorstyle-food-truck-omaha-ne@lead-finder
+DTSTAMP:20261231T211240Z
+DTSTART:20270206T180000
+DTEND:20270206T183000
+SUMMARY:Call lead: Guerrero flavorstyle food truck (Omaha NE)
+LOCATION:3952 Q St S\, Omaha\, NE 68107
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (402) 359-3520\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 56.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 33\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: food truck  |  City: Omaha NE\nAddress: 39
+ 52 Q St S\, Omaha\, NE 68107\nDashboard: https://arjunganesh2011.github.io
+ /lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
