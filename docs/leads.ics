@@ -8,65 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:vitalguard-insurance-new-york-buffalo-ny@lead-finder
-DTSTAMP:20261024T175132Z
-DTSTART:20261225T090000
-DTEND:20261225T093000
-SUMMARY:Call lead: VitalGuard Insurance\, New York (Buffalo NY)
-LOCATION:1459 Kensington Ave\, Buffalo\, NY 14215
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (716) 577-9159\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 69.0  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 58\nAffordability: Established - go
- od fit for Growth\nNiche: insurance agency  |  City: Buffalo NY\nAddress: 
- 1459 Kensington Ave\, Buffalo\, NY 14215\nDashboard: https://arjunganesh20
- 11.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fifth-st-services-llc-fresno-ca@lead-finder
-DTSTAMP:20261024T175132Z
-DTSTART:20261225T150000
-DTEND:20261225T153000
-SUMMARY:Call lead: FIFTH ST SERVICES LLC (Fresno CA)
-LOCATION:1900-1998 S Fifth St\, Fresno\, CA 93702
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (559) 666-8599\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 69.0  |  No-website
-  confidence: 92.0%  |  Buyer signal: 46\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: catering company  |  City: Fresno CA\nAddr
- ess: 1900-1998 S Fifth St\, Fresno\, CA 93702\nSocials: facebook: https://
- www.facebook.com/emmasTacos/ | instagram: https://www.instagram.com/fifth_
- st_services_llc/\nDashboard: https://arjunganesh2011.github.io/lead-finder
- /
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fast-insurance-ny-buffalo-ny@lead-finder
-DTSTAMP:20261024T175132Z
-DTSTART:20261225T180000
-DTEND:20261225T183000
-SUMMARY:Call lead: Fast Insurance\, NY (Buffalo NY)
-LOCATION:3186-3218 Sheridan Dr\, Buffalo\, NY 14226
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (516) 406-8119\nEmail: n
- ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 65.5  |  No-websi
- te confidence: 80.0%  |  Buyer signal: 51\nAffordability: Established - go
- od fit for Growth\nNiche: insurance agency  |  City: Buffalo NY\nAddress: 
- 3186-3218 Sheridan Dr\, Buffalo\, NY 14226\nDashboard: https://arjunganesh
- 2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:divine-bridal-co-richmond-va@lead-finder
 DTSTAMP:20261026T201837Z
 DTSTART:20261226T090000
@@ -2602,6 +2543,87 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (402) 359-3520\nEmail: n
   - best pitched Starter\nNiche: food truck  |  City: Omaha NE\nAddress: 39
  52 Q St S\, Omaha\, NE 68107\nDashboard: https://arjunganesh2011.github.io
  /lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mayo-insurance-agency-a-hilb-group-company-virginia-beach-va@lead-finder
+DTSTAMP:20270101T213514Z
+DTSTART:20270207T090000
+DTEND:20270207T093000
+SUMMARY:Call lead: Mayo Insurance Agency - A Hilb Group Company (Virginia B
+ each VA)
+LOCATION:1917 Laskin Rd Service Rd Ste 101\, Virginia Beach\, VA 23454
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (757) 496-5685\nEmail: n
+ ot found\nTier: Premium ($3\,500 build + $499/mo)\nScore: 83.0  |  No-webs
+ ite confidence: 92.0%  |  Buyer signal: 74\nAffordability: High earner - c
+ omfortably fits Premium\nNiche: insurance agency  |  City: Virginia Beach 
+ VA\nAddress: 1917 Laskin Rd Service Rd Ste 101\, Virginia Beach\, VA 23454
+ \nDashboard: https://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:affordable-insurance-assistance-virginia-beach-virginia-beach-va@lead-finder
+DTSTAMP:20270101T213514Z
+DTSTART:20270207T150000
+DTEND:20270207T153000
+SUMMARY:Call lead: Affordable Insurance Assistance Virginia Beach (Virginia
+  Beach VA)
+LOCATION:1517 Lynnhaven Pkwy #104\, Virginia Beach\, VA 23453
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (315) 202-8773\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 74.5  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 57\nAffordability: Established - go
+ od fit for Growth\nNiche: insurance agency  |  City: Virginia Beach VA\nAd
+ dress: 1517 Lynnhaven Pkwy #104\, Virginia Beach\, VA 23453\nDashboard: ht
+ tps://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:low-cost-auto-insurance-express-virginia-beach-va@lead-finder
+DTSTAMP:20270101T213514Z
+DTSTART:20270207T180000
+DTEND:20270207T183000
+SUMMARY:Call lead: Low Cost Auto Insurance Express (Virginia Beach VA)
+LOCATION:1300 Diamond Springs Rd Ste 209\, Virginia Beach\, VA 23455
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (980) 748-4102\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 74.5  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 57\nAffordability: Established - go
+ od fit for Growth\nNiche: insurance agency  |  City: Virginia Beach VA\nAd
+ dress: 1300 Diamond Springs Rd Ste 209\, Virginia Beach\, VA 23455\nSocial
+ s: yelp: https://www.yelp.com/search?cflt=autoinsurance&find_near=servicio
+ s-latinos-norfolk-3\nDashboard: https://arjunganesh2011.github.io/lead-fin
+ der/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:auto-insurance-bargainers-virginia-beach-va-virginia-beach-va@lead-finder
+DTSTAMP:20270101T213514Z
+DTSTART:20270208T090000
+DTEND:20270208T093000
+SUMMARY:Call lead: Auto Insurance Bargainers - Virginia Beach\, VA (Virgini
+ a Beach VA)
+LOCATION:5328 Sundance Ct\, Virginia Beach\, VA 23464
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (218) 203-2664\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 74.0  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 56\nAffordability: Established - go
+ od fit for Growth\nNiche: insurance agency  |  City: Virginia Beach VA\nAd
+ dress: 5328 Sundance Ct\, Virginia Beach\, VA 23464\nDashboard: https://ar
+ junganesh2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
