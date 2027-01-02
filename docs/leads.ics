@@ -8,65 +8,6 @@ X-WR-CALDESC:Lead calls - 9am / 3pm / 6pm, 3 per day
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:divine-bridal-co-richmond-va@lead-finder
-DTSTAMP:20261026T201837Z
-DTSTART:20261226T090000
-DTEND:20261226T093000
-SUMMARY:Call lead: Divine Bridal Co. (Richmond VA)
-LOCATION:9550 Midlothian Turnpike Ste 102\, Richmond\, VA 23235
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (804) 320-1415\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 68.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 45\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: bridal shop  |  City: Richmond VA\nAddress
- : 9550 Midlothian Turnpike Ste 102\, Richmond\, VA 23235\nSocials: yelp: h
- ttps://www.yelp.com/biz/divine-bridal-bon-air | instagram: https://www.ins
- tagram.com/divine_bridalco/\nDashboard: https://arjunganesh2011.github.io/
- lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:caliber-appliance-service-toledo-oh@lead-finder
-DTSTAMP:20261027T194847Z
-DTSTART:20261226T150000
-DTEND:20261226T153000
-SUMMARY:Call lead: Caliber Appliance Service (Toledo OH)
-LOCATION:322 N Erie St\, Toledo\, OH 43604
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (567) 202-9202\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 59.5  |  No-website
-  confidence: 92.0%  |  Buyer signal: 27\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Toledo OH\nAddr
- ess: 322 N Erie St\, Toledo\, OH 43604\nDashboard: https://arjunganesh2011
- .github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:penelope-appliance-repair-toledo-oh@lead-finder
-DTSTAMP:20261027T194847Z
-DTSTART:20261226T180000
-DTEND:20261226T183000
-SUMMARY:Call lead: Penelope Appliance Repair (Toledo OH)
-LOCATION:300 Madison Ave #277\, Toledo\, OH 43604
-DESCRIPTION:Contact: unknown - ask on call\nPhone: (419) 593-1041\nEmail: n
- ot found\nTier: Starter ($800 build + $150/mo)\nScore: 53.5  |  No-website
-  confidence: 80.0%  |  Buyer signal: 27\nAffordability: Lean / early-stage
-  - best pitched Starter\nNiche: appliance repair  |  City: Toledo OH\nAddr
- ess: 300 Madison Ave #277\, Toledo\, OH 43604\nDashboard: https://arjungan
- esh2011.github.io/lead-finder/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Call this lead
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:boise-flooring-inc-boise-id@lead-finder
 DTSTAMP:20261028T200452Z
 DTSTART:20261227T090000
@@ -2624,6 +2565,64 @@ DESCRIPTION:Contact: unknown - ask on call\nPhone: (218) 203-2664\nEmail: n
  od fit for Growth\nNiche: insurance agency  |  City: Virginia Beach VA\nAd
  dress: 5328 Sundance Ct\, Virginia Beach\, VA 23464\nDashboard: https://ar
  junganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flexible-insurance-agency-salt-lake-city-ut@lead-finder
+DTSTAMP:20270102T195249Z
+DTSTART:20270208T150000
+DTEND:20270208T153000
+SUMMARY:Call lead: Flexible Insurance Agency (Salt Lake City UT)
+LOCATION:2319 UT-186\, Salt Lake City\, UT 84109
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (435) 239-3481\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 71.5  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 51\nAffordability: Established - go
+ od fit for Growth\nNiche: insurance agency  |  City: Salt Lake City UT\nAd
+ dress: 2319 UT-186\, Salt Lake City\, UT 84109\nDashboard: https://arjunga
+ nesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flowerama-mobile-al@lead-finder
+DTSTAMP:20270102T195249Z
+DTSTART:20270208T180000
+DTEND:20270208T183000
+SUMMARY:Call lead: Flowerama (Mobile AL)
+LOCATION:3000 Airport Blvd\, Mobile\, AL 36606
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (251) 473-3371\nEmail: n
+ ot found\nTier: Growth ($1\,800 build + $299/mo)\nScore: 71.0  |  No-websi
+ te confidence: 92.0%  |  Buyer signal: 50\nAffordability: Established - go
+ od fit for Growth\nNiche: florist  |  City: Mobile AL\nAddress: 3000 Airpo
+ rt Blvd\, Mobile\, AL 36606\nSocials: yelp: https://www.yelp.com/biz/flowe
+ rama-mobile-mobile | facebook: https://www.facebook.com/FloweramaMobile/\n
+ Dashboard: https://arjunganesh2011.github.io/lead-finder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Call this lead
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:windy-city-eatz-truck-chattanooga-tn@lead-finder
+DTSTAMP:20270102T195249Z
+DTSTART:20270209T090000
+DTEND:20270209T093000
+SUMMARY:Call lead: Windy City Eatz Truck (Chattanooga TN)
+LOCATION:508 Talley Rd\, Chattanooga\, TN 37411
+DESCRIPTION:Contact: unknown - ask on call\nPhone: (423) 710-6577\nEmail: n
+ ot found\nTier: Starter ($800 build + $150/mo)\nScore: 62.5  |  No-website
+  confidence: 80.0%  |  Buyer signal: 45\nAffordability: Lean / early-stage
+  - best pitched Starter\nNiche: food truck  |  City: Chattanooga TN\nAddre
+ ss: 508 Talley Rd\, Chattanooga\, TN 37411\nDashboard: https://arjunganesh
+ 2011.github.io/lead-finder/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Call this lead
